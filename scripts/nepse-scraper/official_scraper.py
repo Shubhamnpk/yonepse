@@ -613,25 +613,78 @@ def write_snapshot_if_changed(filepath, data, label, min_existing_ratio=0.8):
     print(f"Updated {label} with {len(data) if isinstance(data, list) else 'new'} rows.")
     return True
 
-def financial_report_key(report):
-    """Build a stable identity for append-only financial reports."""
-    if not isinstance(report, dict):
-        return json.dumps(report, sort_keys=True)
+FINANCIAL_VALUE_FIELDS = (
+    'pe',
+    'eps',
+    'paid_up_capital',
+    'profit',
+    'net_worth_per_share',
+)
+
+def _document_key(document):
+    """Return the stable identity of a single attached document."""
+    if not isinstance(document, dict):
+        return ('', '')
+    return (
+        str(document.get('path') or ''),
+        str(document.get('submitted_date') or ''),
+    )
+
+def _normalize_documents(documents):
+    """Deduplicate a document list and keep the newest submission first."""
+    if not isinstance(documents, list):
+        return []
+    unique = {}
+    for document in documents:
+        if not isinstance(document, dict):
+            continue
+        key = _document_key(document)
+        if not any(key):
+            continue
+        unique[key] = document
+    return [
+        unique[key]
+        for key in sorted(unique, key=lambda item: (item[1], item[0]), reverse=True)
+    ]
+
+def _document_set_key(documents):
+    """Sorted identity of a document list, ignoring order."""
+    if not isinstance(documents, list):
+        return ()
+    return tuple(sorted(_document_key(doc) for doc in documents if isinstance(doc, dict)))
+
+def _documents_key(report):
+    """Document set of a report, ignoring the order the API returned it in."""
+    return _document_set_key(report.get('documents'))
+
+def _newest_submitted_date(report):
+    """Latest submitted_date across a report's documents."""
     documents = report.get('documents') if isinstance(report.get('documents'), list) else []
-    document_keys = tuple(
-        (
-            str((doc or {}).get('path') or ''),
-            str((doc or {}).get('submitted_date') or ''),
-        )
+    dates = [
+        str(doc.get('submitted_date') or '')
         for doc in documents
         if isinstance(doc, dict)
-    )
+    ]
+    return max(dates, default='')
+
+def financial_report_key(report):
+    """Build a stable identity for a financial filing.
+
+    Documents are deliberately left out of the identity. NEPSE can return the
+    same report with its documents reordered, or attach several legitimate
+    files to one quarter (cover letter plus report, a corrected copy). All of
+    that describes one filing, so the documents are merged under one report row
+    instead of appending duplicate rows.
+    """
+    if not isinstance(report, dict):
+        return json.dumps(report, sort_keys=True)
+    values = tuple(report.get(field) for field in FINANCIAL_VALUE_FIELDS)
     return (
         str(report.get('type') or ''),
         str(report.get('quarter') or ''),
         str(report.get('fy') or ''),
         str(report.get('fy_nepali') or ''),
-        document_keys,
+        values,
     )
 
 def company_financial_key(company):
@@ -645,9 +698,11 @@ def company_financial_key(company):
 
 def merge_append_only_financials(existing_records, incoming_records):
     """
-    Preserve stored financial reports and append only reports/companies not seen before.
-    Existing report values are not overwritten because historical financial filings should
-    remain stable once captured.
+    Preserve stored financial reports and append only filings not seen before.
+    When the same filing arrives with more documents, they are merged into the
+    stored report (deduplicated, newest first) instead of appending a duplicate
+    row. Existing figures are never overwritten because historical financial
+    filings should remain stable once captured.
     """
     existing = existing_records if isinstance(existing_records, list) else []
     incoming = incoming_records if isinstance(incoming_records, list) else []
@@ -655,6 +710,7 @@ def merge_append_only_financials(existing_records, incoming_records):
     company_index = {}
     added_reports = 0
     added_companies = 0
+    updated_reports = 0
 
     for company in existing:
         if not isinstance(company, dict):
@@ -683,20 +739,33 @@ def merge_append_only_financials(existing_records, incoming_records):
 
         target = company_index[key]
         target_reports = target.get('reports') if isinstance(target.get('reports'), list) else []
-        seen_reports = {financial_report_key(report) for report in target_reports}
+        stored_by_key = {}
+        for report in target_reports:
+            stored_by_key[financial_report_key(report)] = report
         for report in reports:
             report_key = financial_report_key(report)
-            if report_key in seen_reports:
+            stored = stored_by_key.get(report_key)
+            if stored is None:
+                new_report = {**report, "documents": _normalize_documents(report.get('documents'))}
+                target_reports.append(new_report)
+                stored_by_key[report_key] = new_report
+                added_reports += 1
                 continue
-            target_reports.append(report)
-            seen_reports.add(report_key)
-            added_reports += 1
+            incoming_documents = report.get('documents') if isinstance(report.get('documents'), list) else []
+            if not incoming_documents:
+                continue
+            stored_documents = stored.get('documents') if isinstance(stored.get('documents'), list) else []
+            merged_documents = _normalize_documents(stored_documents + incoming_documents)
+            if _document_set_key(merged_documents) == _document_set_key(stored_documents):
+                continue
+            stored['documents'] = merged_documents
+            updated_reports += 1
         target['reports'] = target_reports
 
-    return merged, added_companies, added_reports
+    return merged, added_companies, added_reports, updated_reports
 
 def write_financials_append_only(filepath, incoming_records, min_existing_ratio=0.8):
-    """Append new financial report records without replacing existing historical rows."""
+    """Append new filings and replace changed documents without touching figures."""
     if not incoming_records:
         print("No company financial report data fetched. Keeping existing file unchanged.")
         return False, load_json_list(filepath)
@@ -711,7 +780,10 @@ def write_financials_append_only(filepath, incoming_records, min_existing_ratio=
             )
             return False, existing
 
-    merged, added_companies, added_reports = merge_append_only_financials(existing, incoming_records)
+    merged, added_companies, added_reports, updated_reports = merge_append_only_financials(
+        existing,
+        incoming_records
+    )
     if not existing:
         os.makedirs(os.path.dirname(filepath), exist_ok=True)
         with open(filepath, 'w', encoding='utf-8') as f:
@@ -719,13 +791,15 @@ def write_financials_append_only(filepath, incoming_records, min_existing_ratio=
         print(f"Created company financial reports with {len(merged)} companies.")
         return True, merged
 
-    if added_reports == 0 and added_companies == 0:
+    if added_reports == 0 and added_companies == 0 and updated_reports == 0:
         print("No new company financial reports found. Keeping existing financials file.")
         return False, existing
 
     os.makedirs(os.path.dirname(filepath), exist_ok=True)
     with open(filepath, 'w', encoding='utf-8') as f:
         json.dump(merged, f, indent=4)
+    if updated_reports:
+        print(f"Merged documents into {updated_reports} existing financial reports.")
     print(f"Appended {added_reports} new financial reports across {added_companies} new companies.")
     return True, merged
 
