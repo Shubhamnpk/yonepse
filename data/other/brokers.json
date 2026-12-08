@@ -21,8 +21,8 @@
             "averageShareTransferDays": 1.67,
             "averageCashDepositDays": 2.67
         },
-        "thirtyDaysTurnover": 2435014775.98,
-        "latestTurnover": 101052819.1,
+        "thirtyDaysTurnover": 2419043367.08,
+        "latestTurnover": 56351246.6,
         "todayStats": null
     },
     {
@@ -46,8 +46,8 @@
             "averageShareTransferDays": 1.75,
             "averageCashDepositDays": 2
         },
-        "thirtyDaysTurnover": 1744073547.16,
-        "latestTurnover": 29272600.5,
+        "thirtyDaysTurnover": 1730076924.16,
+        "latestTurnover": 37538037.8,
         "todayStats": null
     },
     {
@@ -71,9 +71,32 @@
             "averageShareTransferDays": 2.97,
             "averageCashDepositDays": 3.12
         },
-        "thirtyDaysTurnover": 6036877654.15,
-        "latestTurnover": 185534647.1,
-        "todayStats": null
+        "thirtyDaysTurnover": 5947848614.16,
+        "latestTurnover": 218795935.1,
+        "todayStats": {
+            "totalAmount": 218795935.1,
+            "buyAmount": 102859751.6,
+            "buyQuantity": 282163,
+            "buyTransactions": 739,
+            "buyQuantityPercentage": 2.18,
+            "sellAmount": 115936183.5,
+            "sellQuantity": 273016,
+            "sellTransactions": 960,
+            "sellQuantityPercentage": 2.11,
+            "matchingAmount": 2022002,
+            "matchingQuantity": 3169,
+            "matchingTransactions": 12,
+            "averageBuyRate": 364.54,
+            "averageSellRate": 424.65,
+            "topStock": {
+                "symbol": "MDBPO",
+                "name": "Miteri Development Bank Ltd. Promoter Share",
+                "iconUrl": "sharehub/images/2024/08/30/062210-mdb-logo.png",
+                "totalAmount": 31411000,
+                "buyAmount": 31411000,
+                "sellAmount": 0
+            }
+        }
     },
     {
         "id": 113,
@@ -96,8 +119,8 @@
             "averageShareTransferDays": 4,
             "averageCashDepositDays": 5
         },
-        "thirtyDaysTurnover": 1196220878.49,
-        "latestTurnover": 28674739.5,
+        "thirtyDaysTurnover": 1184604770.59,
+        "latestTurnover": 32198266.400000002,
         "todayStats": null
     },
     {
@@ -124,8 +147,8 @@
             "averageShareTransferDays": 1.74,
             "averageCashDepositDays": 2.74
         },
-        "thirtyDaysTurnover": 4554838651.25,
-        "latestTurnover": 100046800.1,
+        "thirtyDaysTurnover": 4539177894.35,
+        "latestTurnover": 98217317.6,
         "todayStats": null
     },
     {
@@ -152,8 +175,8 @@
             "averageShareTransferDays": 2.75,
             "averageCashDepositDays": 4.75
         },
-        "thirtyDaysTurnover": 2190337558.1,
-        "latestTurnover": 45139462.1,
+        "thirtyDaysTurnover": 2187176834.43,
+        "latestTurnover": 63719554.33,
         "todayStats": null
     },
     {
@@ -179,8 +202,8 @@
             "averageShareTransferDays": 6.5,
             "averageCashDepositDays": 8
         },
-        "thirtyDaysTurnover": 2236533583.08,
-        "latestTurnover": 48692583.9,
+        "thirtyDaysTurnover": 2245504585.68,
+        "latestTurnover": 76512826.6,
         "todayStats": null
     },
     {
@@ -205,8 +228,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1042721511.71,
-        "latestTurnover": 52158819.8,
+        "thirtyDaysTurnover": 1060709239.91,
+        "latestTurnover": 41651268.2,
         "todayStats": null
     },
     {
@@ -232,8 +255,8 @@
             "averageShareTransferDays": 2.58,
             "averageCashDepositDays": 3.42
         },
-        "thirtyDaysTurnover": 1367948269.01,
-        "latestTurnover": 31100220.3,
+        "thirtyDaysTurnover": 1343590364.51,
+        "latestTurnover": 29499935.5,
         "todayStats": null
     },
     {
@@ -259,8 +282,8 @@
             "averageShareTransferDays": 6.43,
             "averageCashDepositDays": 3.43
         },
-        "thirtyDaysTurnover": 2175206171.76,
-        "latestTurnover": 73636290.8,
+        "thirtyDaysTurnover": 2168821040.46,
+        "latestTurnover": 78640174.8,
         "todayStats": null
     },
     {
@@ -285,32 +308,9 @@
             "averageShareTransferDays": 4.9,
             "averageCashDepositDays": 4.9
         },
-        "thirtyDaysTurnover": 7625649405.61,
-        "latestTurnover": 371018958,
-        "todayStats": {
-            "totalAmount": 371018958,
-            "buyAmount": 80641347.7,
-            "buyQuantity": 165726,
-            "buyTransactions": 848,
-            "buyQuantityPercentage": 1.49,
-            "sellAmount": 290377610.3,
-            "sellQuantity": 477234,
-            "sellTransactions": 900,
-            "sellQuantityPercentage": 4.29,
-            "matchingAmount": 8276303.8,
-            "matchingQuantity": 14560,
-            "matchingTransactions": 17,
-            "averageBuyRate": 486.59,
-            "averageSellRate": 608.46,
-            "topStock": {
-                "symbol": "NLIC",
-                "name": "Nepal Life Insurance Co. Ltd.",
-                "iconUrl": "sharehub/images/2025/01/21/020937-nepal-life-insurance-logo.png",
-                "totalAmount": 8983276.9,
-                "buyAmount": 8969024.9,
-                "sellAmount": 14252
-            }
-        }
+        "thirtyDaysTurnover": 7597993393.11,
+        "latestTurnover": 152342264.8,
+        "todayStats": null
     },
     {
         "id": 121,
@@ -336,8 +336,8 @@
             "averageShareTransferDays": 2.33,
             "averageCashDepositDays": 2.89
         },
-        "thirtyDaysTurnover": 3637393098.83,
-        "latestTurnover": 93309492,
+        "thirtyDaysTurnover": 3581697517.83,
+        "latestTurnover": 59178101.3,
         "todayStats": null
     },
     {
@@ -363,30 +363,30 @@
             "averageShareTransferDays": 5.6,
             "averageCashDepositDays": 5.6
         },
-        "thirtyDaysTurnover": 8494541485.87,
-        "latestTurnover": 278385176.85,
+        "thirtyDaysTurnover": 8504489508.57,
+        "latestTurnover": 261467566.3,
         "todayStats": {
-            "totalAmount": 278385176.85,
-            "buyAmount": 114499655.2,
-            "buyQuantity": 333335,
-            "buyTransactions": 1048,
-            "buyQuantityPercentage": 3,
-            "sellAmount": 163885521.65,
-            "sellQuantity": 464469,
-            "sellTransactions": 1210,
-            "sellQuantityPercentage": 4.18,
-            "matchingAmount": 10774842.1,
-            "matchingQuantity": 32742,
-            "matchingTransactions": 32,
-            "averageBuyRate": 343.5,
-            "averageSellRate": 352.84,
+            "totalAmount": 261467566.3,
+            "buyAmount": 100202801.8,
+            "buyQuantity": 256812,
+            "buyTransactions": 910,
+            "buyQuantityPercentage": 1.98,
+            "sellAmount": 161264764.5,
+            "sellQuantity": 390875,
+            "sellTransactions": 929,
+            "sellQuantityPercentage": 3.02,
+            "matchingAmount": 8270210.5,
+            "matchingQuantity": 20330,
+            "matchingTransactions": 25,
+            "averageBuyRate": 390.18,
+            "averageSellRate": 412.57,
             "topStock": {
                 "symbol": "KBL",
                 "name": "Kumari Bank Limited",
                 "iconUrl": "sharehub/icons/2024/08/18/074600-kbl-logo.png",
-                "totalAmount": 23632614.2,
-                "buyAmount": 15552329.2,
-                "sellAmount": 8080285
+                "totalAmount": 11555752.6,
+                "buyAmount": 10434392.6,
+                "sellAmount": 1121360
             }
         }
     },
@@ -411,8 +411,8 @@
             "averageShareTransferDays": 334.67,
             "averageCashDepositDays": 233334.33
         },
-        "thirtyDaysTurnover": 849396154.35,
-        "latestTurnover": 32056302.799999997,
+        "thirtyDaysTurnover": 832577493.35,
+        "latestTurnover": 26976834.900000002,
         "todayStats": null
     },
     {
@@ -437,8 +437,8 @@
             "averageShareTransferDays": 2.8,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 2181245917.82,
-        "latestTurnover": 43375363.4,
+        "thirtyDaysTurnover": 2180577495.32,
+        "latestTurnover": 90301635.5,
         "todayStats": null
     },
     {
@@ -462,8 +462,8 @@
             "averageShareTransferDays": 5.8,
             "averageCashDepositDays": 16.2
         },
-        "thirtyDaysTurnover": 1240471912.41,
-        "latestTurnover": 54574171,
+        "thirtyDaysTurnover": 1255941483.01,
+        "latestTurnover": 73869059.2,
         "todayStats": null
     },
     {
@@ -489,8 +489,8 @@
             "averageShareTransferDays": 3.44,
             "averageCashDepositDays": 13.56
         },
-        "thirtyDaysTurnover": 2649038143.5,
-        "latestTurnover": 60509830.7,
+        "thirtyDaysTurnover": 2634704704.6,
+        "latestTurnover": 57231586,
         "todayStats": null
     },
     {
@@ -515,8 +515,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3.6
         },
-        "thirtyDaysTurnover": 2919900475.69,
-        "latestTurnover": 81476889.4,
+        "thirtyDaysTurnover": 2891009160.99,
+        "latestTurnover": 67590308,
         "todayStats": null
     },
     {
@@ -540,8 +540,8 @@
             "averageShareTransferDays": 2.8,
             "averageCashDepositDays": 3.6
         },
-        "thirtyDaysTurnover": 3313490109.04,
-        "latestTurnover": 86740213.1,
+        "thirtyDaysTurnover": 3313188054.34,
+        "latestTurnover": 103883536.8,
         "todayStats": null
     },
     {
@@ -566,8 +566,8 @@
             "averageShareTransferDays": 3.33,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 3178496200.58,
-        "latestTurnover": 59495361.6,
+        "thirtyDaysTurnover": 3144129414.98,
+        "latestTurnover": 63225498.6,
         "todayStats": null
     },
     {
@@ -589,8 +589,8 @@
             "averageShareTransferDays": 6.67,
             "averageCashDepositDays": 7
         },
-        "thirtyDaysTurnover": 3482714787.81,
-        "latestTurnover": 78755847.1,
+        "thirtyDaysTurnover": 3475300238.61,
+        "latestTurnover": 93365619.1,
         "todayStats": null
     },
     {
@@ -616,8 +616,8 @@
             "averageShareTransferDays": 2.71,
             "averageCashDepositDays": 5.14
         },
-        "thirtyDaysTurnover": 3218985859.31,
-        "latestTurnover": 69443142.1,
+        "thirtyDaysTurnover": 3204191086.11,
+        "latestTurnover": 61621110.4,
         "todayStats": null
     },
     {
@@ -643,8 +643,8 @@
             "averageShareTransferDays": 2.38,
             "averageCashDepositDays": 2.88
         },
-        "thirtyDaysTurnover": 5097767672.45,
-        "latestTurnover": 145625146.8,
+        "thirtyDaysTurnover": 5084680558.08,
+        "latestTurnover": 146970266.07999998,
         "todayStats": null
     },
     {
@@ -669,32 +669,9 @@
             "averageShareTransferDays": 2.2,
             "averageCashDepositDays": 10002.4
         },
-        "thirtyDaysTurnover": 8185616411.96,
-        "latestTurnover": 231368895.3,
-        "todayStats": {
-            "totalAmount": 231368895.3,
-            "buyAmount": 154382738.5,
-            "buyQuantity": 827099,
-            "buyTransactions": 826,
-            "buyQuantityPercentage": 7.44,
-            "sellAmount": 76986156.8,
-            "sellQuantity": 166868,
-            "sellTransactions": 601,
-            "sellQuantityPercentage": 1.5,
-            "matchingAmount": 8385662.5,
-            "matchingQuantity": 21466,
-            "matchingTransactions": 28,
-            "averageBuyRate": 186.66,
-            "averageSellRate": 461.36,
-            "topStock": {
-                "symbol": "PHCL",
-                "name": "Peoples Hydropower Company Limited",
-                "iconUrl": "sharehub/icons/2024/01/12/090041-phcl.png",
-                "totalAmount": 45100092.300000004,
-                "buyAmount": 40225495.6,
-                "sellAmount": 4874596.7
-            }
-        }
+        "thirtyDaysTurnover": 8157362494.26,
+        "latestTurnover": 118992485.4,
+        "todayStats": null
     },
     {
         "id": 136,
@@ -728,30 +705,30 @@
             "averageShareTransferDays": 4.2,
             "averageCashDepositDays": 10.73
         },
-        "thirtyDaysTurnover": 11069360041.2,
-        "latestTurnover": 247016251.65,
+        "thirtyDaysTurnover": 11077722949.52,
+        "latestTurnover": 256900606.06,
         "todayStats": {
-            "totalAmount": 247016251.65,
-            "buyAmount": 122059028,
-            "buyQuantity": 741214,
-            "buyTransactions": 1369,
-            "buyQuantityPercentage": 6.67,
-            "sellAmount": 124957223.65,
-            "sellQuantity": 311252,
-            "sellTransactions": 1453,
-            "sellQuantityPercentage": 2.8,
-            "matchingAmount": 4290590.1,
-            "matchingQuantity": 16299,
-            "matchingTransactions": 45,
-            "averageBuyRate": 164.67,
-            "averageSellRate": 401.47,
+            "totalAmount": 256900606.06,
+            "buyAmount": 134064579.16,
+            "buyQuantity": 543295,
+            "buyTransactions": 1528,
+            "buyQuantityPercentage": 4.19,
+            "sellAmount": 122836026.9,
+            "sellQuantity": 317578,
+            "sellTransactions": 1435,
+            "sellQuantityPercentage": 2.45,
+            "matchingAmount": 16645350.3,
+            "matchingQuantity": 57898,
+            "matchingTransactions": 48,
+            "averageBuyRate": 246.76,
+            "averageSellRate": 386.79,
             "topStock": {
-                "symbol": "MKCL",
-                "name": "Muktinath Krishi Company Limited",
-                "iconUrl": "sharehub/icons/2024/01/12/040707-muktinath-krishi-logo.png",
-                "totalAmount": 22310367.2,
-                "buyAmount": 19852193.4,
-                "sellAmount": 2458173.8
+                "symbol": "NMB",
+                "name": "NMB Bank Limited",
+                "iconUrl": "sharehub/icons/2024/08/15/102148-nmb-logo.png",
+                "totalAmount": 10659100.9,
+                "buyAmount": 8861016.5,
+                "sellAmount": 1798084.4
             }
         }
     },
@@ -777,8 +754,8 @@
             "averageShareTransferDays": 2.83,
             "averageCashDepositDays": 3.89
         },
-        "thirtyDaysTurnover": 6088800626.16,
-        "latestTurnover": 168568041.2,
+        "thirtyDaysTurnover": 6045931546.94,
+        "latestTurnover": 150312345.89999998,
         "todayStats": null
     },
     {
@@ -803,8 +780,8 @@
             "averageShareTransferDays": 3.2,
             "averageCashDepositDays": 3.8
         },
-        "thirtyDaysTurnover": 3596805484.05,
-        "latestTurnover": 68600679.4,
+        "thirtyDaysTurnover": 3552272332.09,
+        "latestTurnover": 67967457.04,
         "todayStats": null
     },
     {
@@ -829,8 +806,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 853518820.94,
-        "latestTurnover": 31296804.799999997,
+        "thirtyDaysTurnover": 850895939.44,
+        "latestTurnover": 20696317.8,
         "todayStats": null
     },
     {
@@ -860,9 +837,32 @@
             "averageShareTransferDays": 2.8,
             "averageCashDepositDays": 5.97
         },
-        "thirtyDaysTurnover": 7833787744.66,
-        "latestTurnover": 161622548.4,
-        "todayStats": null
+        "thirtyDaysTurnover": 7830020766.86,
+        "latestTurnover": 197511655.2,
+        "todayStats": {
+            "totalAmount": 197511655.2,
+            "buyAmount": 89159368.6,
+            "buyQuantity": 200768,
+            "buyTransactions": 958,
+            "buyQuantityPercentage": 1.55,
+            "sellAmount": 108352286.6,
+            "sellQuantity": 232558,
+            "sellTransactions": 1374,
+            "sellQuantityPercentage": 1.8,
+            "matchingAmount": 3656175.9,
+            "matchingQuantity": 7906,
+            "matchingTransactions": 32,
+            "averageBuyRate": 444.09,
+            "averageSellRate": 465.92,
+            "topStock": {
+                "symbol": "HEI",
+                "name": "Himalayan Everest Insurance Limited",
+                "iconUrl": "sharehub/icons/2024/08/13/091126-heip.png",
+                "totalAmount": 7277846,
+                "buyAmount": 7277846,
+                "sellAmount": 0
+            }
+        }
     },
     {
         "id": 143,
@@ -888,9 +888,32 @@
             "averageShareTransferDays": 2.33,
             "averageCashDepositDays": 3.33
         },
-        "thirtyDaysTurnover": 5593344383.99,
-        "latestTurnover": 142786738.6,
-        "todayStats": null
+        "thirtyDaysTurnover": 5536921529.99,
+        "latestTurnover": 199791069.5,
+        "todayStats": {
+            "totalAmount": 199791069.5,
+            "buyAmount": 83869808.4,
+            "buyQuantity": 195305,
+            "buyTransactions": 756,
+            "buyQuantityPercentage": 1.51,
+            "sellAmount": 115921261.1,
+            "sellQuantity": 305895,
+            "sellTransactions": 792,
+            "sellQuantityPercentage": 2.36,
+            "matchingAmount": 4540637,
+            "matchingQuantity": 12161,
+            "matchingTransactions": 19,
+            "averageBuyRate": 429.43,
+            "averageSellRate": 378.96,
+            "topStock": {
+                "symbol": "CFCL",
+                "name": "Central Finance Co. Ltd.",
+                "iconUrl": "sharehub/images/2024/09/02/025918-cfcl-logo.png",
+                "totalAmount": 31094889.4,
+                "buyAmount": 29364856.2,
+                "sellAmount": 1730033.2
+            }
+        }
     },
     {
         "id": 133,
@@ -915,8 +938,8 @@
             "averageShareTransferDays": 5,
             "averageCashDepositDays": 5.5
         },
-        "thirtyDaysTurnover": 2142527160.08,
-        "latestTurnover": 30124040.7,
+        "thirtyDaysTurnover": 2129719228.68,
+        "latestTurnover": 61166446.5,
         "todayStats": null
     },
     {
@@ -941,8 +964,8 @@
             "averageShareTransferDays": 2.94,
             "averageCashDepositDays": 2.83
         },
-        "thirtyDaysTurnover": 3521747796.65,
-        "latestTurnover": 79934376.75,
+        "thirtyDaysTurnover": 3521526407.05,
+        "latestTurnover": 97203618.4,
         "todayStats": null
     },
     {
@@ -969,30 +992,30 @@
             "averageShareTransferDays": 2.36,
             "averageCashDepositDays": 3.43
         },
-        "thirtyDaysTurnover": 10464835211.46,
-        "latestTurnover": 376694010.92999995,
+        "thirtyDaysTurnover": 10343358740.4,
+        "latestTurnover": 264234448.54,
         "todayStats": {
-            "totalAmount": 376694010.92999995,
-            "buyAmount": 170635610.2,
-            "buyQuantity": 478747,
-            "buyTransactions": 2068,
-            "buyQuantityPercentage": 4.31,
-            "sellAmount": 206058400.73,
-            "sellQuantity": 462927,
-            "sellTransactions": 2199,
-            "sellQuantityPercentage": 4.17,
-            "matchingAmount": 6496852.1,
-            "matchingQuantity": 16024,
-            "matchingTransactions": 99,
-            "averageBuyRate": 356.42,
-            "averageSellRate": 445.12,
+            "totalAmount": 264234448.54,
+            "buyAmount": 132174347.24,
+            "buyQuantity": 343481,
+            "buyTransactions": 2059,
+            "buyQuantityPercentage": 2.65,
+            "sellAmount": 132060101.3,
+            "sellQuantity": 334403,
+            "sellTransactions": 1716,
+            "sellQuantityPercentage": 2.58,
+            "matchingAmount": 5553267.1,
+            "matchingQuantity": 16472,
+            "matchingTransactions": 98,
+            "averageBuyRate": 384.81,
+            "averageSellRate": 394.91,
             "topStock": {
-                "symbol": "CZBIL",
-                "name": "Citizens Bank International Limited",
-                "iconUrl": "sharehub/images/2024/12/26/012250-citizens-bank-logo.png",
-                "totalAmount": 9563600.899999999,
-                "buyAmount": 9375950.2,
-                "sellAmount": 187650.7
+                "symbol": "GVL",
+                "name": "Green Ventures Limited",
+                "iconUrl": "sharehub/images/2024/09/12/014711-gvl-logo.png",
+                "totalAmount": 11490156.5,
+                "buyAmount": 11175793.2,
+                "sellAmount": 314363.3
             }
         }
     },
@@ -1018,8 +1041,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3.33
         },
-        "thirtyDaysTurnover": 3027106586.92,
-        "latestTurnover": 52154434.7,
+        "thirtyDaysTurnover": 3003637023.7,
+        "latestTurnover": 53209503.5,
         "todayStats": null
     },
     {
@@ -1040,13 +1063,13 @@
         "isDealer": "N",
         "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-44-dynamic-money-managers-securities-pvt-ltd.png",
         "rating": {
-            "averageRating": 4.75,
-            "totalRatings": 4,
-            "averageShareTransferDays": 2,
-            "averageCashDepositDays": 2.75
+            "averageRating": 4.8,
+            "totalRatings": 5,
+            "averageShareTransferDays": 3.6,
+            "averageCashDepositDays": 4.2
         },
-        "thirtyDaysTurnover": 10787980473.2,
-        "latestTurnover": 173368000.9,
+        "thirtyDaysTurnover": 10550201435.6,
+        "latestTurnover": 148889249.1,
         "todayStats": null
     },
     {
@@ -1075,30 +1098,30 @@
             "averageShareTransferDays": 3.03,
             "averageCashDepositDays": 4.73
         },
-        "thirtyDaysTurnover": 10281555273.07,
-        "latestTurnover": 224449443.85000002,
+        "thirtyDaysTurnover": 10198246607.37,
+        "latestTurnover": 189196853.10000002,
         "todayStats": {
-            "totalAmount": 224449443.85000002,
-            "buyAmount": 106019901.15,
-            "buyQuantity": 256495,
-            "buyTransactions": 1451,
-            "buyQuantityPercentage": 2.31,
-            "sellAmount": 118429542.7,
-            "sellQuantity": 289878,
-            "sellTransactions": 1447,
-            "sellQuantityPercentage": 2.61,
-            "matchingAmount": 6063390.4,
-            "matchingQuantity": 11619,
-            "matchingTransactions": 62,
-            "averageBuyRate": 413.34,
-            "averageSellRate": 408.55,
+            "totalAmount": 189196853.10000002,
+            "buyAmount": 96629930.7,
+            "buyQuantity": 232957,
+            "buyTransactions": 1471,
+            "buyQuantityPercentage": 1.8,
+            "sellAmount": 92566922.4,
+            "sellQuantity": 275955,
+            "sellTransactions": 1448,
+            "sellQuantityPercentage": 2.13,
+            "matchingAmount": 3183092.6,
+            "matchingQuantity": 8185,
+            "matchingTransactions": 67,
+            "averageBuyRate": 414.8,
+            "averageSellRate": 335.44,
             "topStock": {
-                "symbol": "CBBL",
-                "name": "Chhimek Laghubitta Bittiya Sanstha Limited",
-                "iconUrl": "sharehub/icons/2024/01/12/090151-cbblpo.png",
-                "totalAmount": 3972397.8,
-                "buyAmount": 3033060.5,
-                "sellAmount": 939337.3
+                "symbol": "GVL",
+                "name": "Green Ventures Limited",
+                "iconUrl": "sharehub/images/2024/09/12/014711-gvl-logo.png",
+                "totalAmount": 18894742.4,
+                "buyAmount": 15282741.4,
+                "sellAmount": 3612001
             }
         }
     },
@@ -1127,8 +1150,8 @@
             "averageShareTransferDays": 5,
             "averageCashDepositDays": 7.5
         },
-        "thirtyDaysTurnover": 1284794463.94,
-        "latestTurnover": 26447677.700000003,
+        "thirtyDaysTurnover": 1278013297.13,
+        "latestTurnover": 25644937.6,
         "todayStats": null
     },
     {
@@ -1154,8 +1177,8 @@
             "averageShareTransferDays": 4.14,
             "averageCashDepositDays": 6.57
         },
-        "thirtyDaysTurnover": 2707316511.11,
-        "latestTurnover": 60043618.6,
+        "thirtyDaysTurnover": 2678012135.45,
+        "latestTurnover": 66745655.739999995,
         "todayStats": null
     },
     {
@@ -1185,30 +1208,30 @@
             "averageShareTransferDays": 4.08,
             "averageCashDepositDays": 4.58
         },
-        "thirtyDaysTurnover": 8018927184.95,
-        "latestTurnover": 228344499.10000002,
+        "thirtyDaysTurnover": 7977118368.96,
+        "latestTurnover": 217201304.82,
         "todayStats": {
-            "totalAmount": 228344499.10000002,
-            "buyAmount": 110557096.7,
-            "buyQuantity": 291093,
-            "buyTransactions": 1269,
-            "buyQuantityPercentage": 2.62,
-            "sellAmount": 117787402.4,
-            "sellQuantity": 417571,
-            "sellTransactions": 1144,
-            "sellQuantityPercentage": 3.76,
-            "matchingAmount": 5728494.3,
-            "matchingQuantity": 13714,
-            "matchingTransactions": 48,
-            "averageBuyRate": 379.8,
-            "averageSellRate": 282.08,
+            "totalAmount": 217201304.82,
+            "buyAmount": 111700268.12,
+            "buyQuantity": 281021,
+            "buyTransactions": 1489,
+            "buyQuantityPercentage": 2.17,
+            "sellAmount": 105501036.7,
+            "sellQuantity": 258647,
+            "sellTransactions": 1008,
+            "sellQuantityPercentage": 2,
+            "matchingAmount": 2822909.8,
+            "matchingQuantity": 7634,
+            "matchingTransactions": 34,
+            "averageBuyRate": 397.48,
+            "averageSellRate": 407.9,
             "topStock": {
                 "symbol": "KBL",
                 "name": "Kumari Bank Limited",
                 "iconUrl": "sharehub/icons/2024/08/18/074600-kbl-logo.png",
-                "totalAmount": 18904202,
-                "buyAmount": 17534465.2,
-                "sellAmount": 1369736.8
+                "totalAmount": 11789879.6,
+                "buyAmount": 10928636.1,
+                "sellAmount": 861243.5
             }
         }
     },
@@ -1235,30 +1258,30 @@
             "averageShareTransferDays": 3.63,
             "averageCashDepositDays": 4.41
         },
-        "thirtyDaysTurnover": 9261597434.11,
-        "latestTurnover": 217092475.6,
+        "thirtyDaysTurnover": 9161472505.13,
+        "latestTurnover": 196000952.9,
         "todayStats": {
-            "totalAmount": 217092475.6,
-            "buyAmount": 97295554.6,
-            "buyQuantity": 747756,
-            "buyTransactions": 1399,
-            "buyQuantityPercentage": 6.73,
-            "sellAmount": 119796921,
-            "sellQuantity": 343350,
-            "sellTransactions": 1706,
-            "sellQuantityPercentage": 3.09,
-            "matchingAmount": 3037199.4,
-            "matchingQuantity": 7238,
-            "matchingTransactions": 42,
-            "averageBuyRate": 130.12,
-            "averageSellRate": 348.91,
+            "totalAmount": 196000952.9,
+            "buyAmount": 101446462.9,
+            "buyQuantity": 242506,
+            "buyTransactions": 1438,
+            "buyQuantityPercentage": 1.87,
+            "sellAmount": 94554490,
+            "sellQuantity": 241989,
+            "sellTransactions": 1589,
+            "sellQuantityPercentage": 1.87,
+            "matchingAmount": 4268572.6,
+            "matchingQuantity": 12065,
+            "matchingTransactions": 58,
+            "averageBuyRate": 418.33,
+            "averageSellRate": 390.74,
             "topStock": {
-                "symbol": "PSF",
-                "name": "Prabhu Select Fund",
-                "iconUrl": "sharehub/images/2024/12/24/014601-prabhu-bank-logo.png",
-                "totalAmount": 5876871,
-                "buyAmount": 5875700,
-                "sellAmount": 1171
+                "symbol": "HDL",
+                "name": "Himalayan Distillery Limited",
+                "iconUrl": "sharehub/images/2025/02/11/064656-himalayan-distillery-logo.png",
+                "totalAmount": 11257028.1,
+                "buyAmount": 10973650.1,
+                "sellAmount": 283378
             }
         }
     },
@@ -1284,8 +1307,8 @@
             "averageShareTransferDays": 3.2,
             "averageCashDepositDays": 3.4
         },
-        "thirtyDaysTurnover": 4994506355,
-        "latestTurnover": 111763429.69999999,
+        "thirtyDaysTurnover": 4960740492.3,
+        "latestTurnover": 122995298.19999999,
         "todayStats": null
     },
     {
@@ -1311,8 +1334,8 @@
             "averageShareTransferDays": 2.71,
             "averageCashDepositDays": 4.86
         },
-        "thirtyDaysTurnover": 2025909618.22,
-        "latestTurnover": 55390974.5,
+        "thirtyDaysTurnover": 2048584160.42,
+        "latestTurnover": 68917657.4,
         "todayStats": null
     },
     {
@@ -1339,8 +1362,8 @@
             "averageShareTransferDays": 2.64,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 3794602128.45,
-        "latestTurnover": 127148033.3,
+        "thirtyDaysTurnover": 3809156432.15,
+        "latestTurnover": 92062718.6,
         "todayStats": null
     },
     {
@@ -1365,8 +1388,8 @@
             "averageShareTransferDays": 4.2,
             "averageCashDepositDays": 5.2
         },
-        "thirtyDaysTurnover": 1773551629,
-        "latestTurnover": 58290468.300000004,
+        "thirtyDaysTurnover": 1791530918,
+        "latestTurnover": 57704805.2,
         "todayStats": null
     },
     {
@@ -1391,8 +1414,8 @@
             "averageShareTransferDays": 29.89,
             "averageCashDepositDays": 22224.78
         },
-        "thirtyDaysTurnover": 1387574115.48,
-        "latestTurnover": 38646674.72,
+        "thirtyDaysTurnover": 1361724349.08,
+        "latestTurnover": 25487024.200000003,
         "todayStats": null
     },
     {
@@ -1449,8 +1472,8 @@
             "averageShareTransferDays": 3.29,
             "averageCashDepositDays": 5.14
         },
-        "thirtyDaysTurnover": 4422088352.06,
-        "latestTurnover": 106334837.7,
+        "thirtyDaysTurnover": 4375495984.76,
+        "latestTurnover": 96146991.2,
         "todayStats": null
     },
     {
@@ -1478,8 +1501,8 @@
             "averageShareTransferDays": 3.65,
             "averageCashDepositDays": 6.88
         },
-        "thirtyDaysTurnover": 6436805862.9,
-        "latestTurnover": 206750415.60000002,
+        "thirtyDaysTurnover": 6389235975.47,
+        "latestTurnover": 151894168.89999998,
         "todayStats": null
     },
     {
@@ -1506,30 +1529,30 @@
             "averageShareTransferDays": 3.45,
             "averageCashDepositDays": 4.78
         },
-        "thirtyDaysTurnover": 24813530327.66,
-        "latestTurnover": 569721856.64,
+        "thirtyDaysTurnover": 24683739248.41,
+        "latestTurnover": 641499927.2,
         "todayStats": {
-            "totalAmount": 569721856.64,
-            "buyAmount": 253574372.2,
-            "buyQuantity": 538465,
-            "buyTransactions": 4077,
-            "buyQuantityPercentage": 4.85,
-            "sellAmount": 316147484.44,
-            "sellQuantity": 798315,
-            "sellTransactions": 4562,
-            "sellQuantityPercentage": 7.18,
-            "matchingAmount": 19878431.2,
-            "matchingQuantity": 42544,
-            "matchingTransactions": 487,
-            "averageBuyRate": 470.92,
-            "averageSellRate": 396.02,
+            "totalAmount": 641499927.2,
+            "buyAmount": 324136947.2,
+            "buyQuantity": 772239,
+            "buyTransactions": 4001,
+            "buyQuantityPercentage": 5.96,
+            "sellAmount": 317362980,
+            "sellQuantity": 787459,
+            "sellTransactions": 4714,
+            "sellQuantityPercentage": 6.08,
+            "matchingAmount": 24979315.5,
+            "matchingQuantity": 57544,
+            "matchingTransactions": 462,
+            "averageBuyRate": 419.74,
+            "averageSellRate": 403.02,
             "topStock": {
-                "symbol": "MKCL",
-                "name": "Muktinath Krishi Company Limited",
-                "iconUrl": "sharehub/icons/2024/01/12/040707-muktinath-krishi-logo.png",
-                "totalAmount": 21167043.3,
-                "buyAmount": 19171453.3,
-                "sellAmount": 1995590
+                "symbol": "GHL",
+                "name": "Ghalemdi Hydro Limited",
+                "iconUrl": "sharehub/images/2024/12/02/053622-ghalemdi-hydropower-limited-logo.png",
+                "totalAmount": 34071439.7,
+                "buyAmount": 26906755,
+                "sellAmount": 7164684.7
             }
         }
     },
@@ -1556,8 +1579,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 2940294209.2,
-        "latestTurnover": 73687179.1,
+        "thirtyDaysTurnover": 2945572634.7,
+        "latestTurnover": 58136043.5,
         "todayStats": null
     },
     {
@@ -1581,8 +1604,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 2
         },
-        "thirtyDaysTurnover": 3472608156.8,
-        "latestTurnover": 29026696.4,
+        "thirtyDaysTurnover": 3442273804,
+        "latestTurnover": 71185293.9,
         "todayStats": null
     },
     {
@@ -1606,8 +1629,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 547493626.8,
-        "latestTurnover": 5763202.9,
+        "thirtyDaysTurnover": 518715928.5,
+        "latestTurnover": 4409649.5,
         "todayStats": null
     },
     {
@@ -1632,8 +1655,8 @@
             "averageShareTransferDays": 18.6,
             "averageCashDepositDays": 17.6
         },
-        "thirtyDaysTurnover": 5397171643.88,
-        "latestTurnover": 73830461,
+        "thirtyDaysTurnover": 5312547423.78,
+        "latestTurnover": 123595037.6,
         "todayStats": null
     },
     {
@@ -1657,8 +1680,8 @@
             "averageShareTransferDays": 6.33,
             "averageCashDepositDays": 8
         },
-        "thirtyDaysTurnover": 2936525906.69,
-        "latestTurnover": 208015212.35,
+        "thirtyDaysTurnover": 2924574328.79,
+        "latestTurnover": 43923495.9,
         "todayStats": null
     },
     {
@@ -1682,8 +1705,8 @@
             "averageShareTransferDays": 1.95,
             "averageCashDepositDays": 2.6
         },
-        "thirtyDaysTurnover": 3849540409.98,
-        "latestTurnover": 116506930.85,
+        "thirtyDaysTurnover": 3839219480.18,
+        "latestTurnover": 134280199.6,
         "todayStats": null
     },
     {
@@ -1707,8 +1730,8 @@
             "averageShareTransferDays": 3.33,
             "averageCashDepositDays": 3.33
         },
-        "thirtyDaysTurnover": 4513277746.05,
-        "latestTurnover": 33192828.4,
+        "thirtyDaysTurnover": 4398255551.75,
+        "latestTurnover": 57026701.2,
         "todayStats": null
     },
     {
@@ -1732,8 +1755,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 3172331465.8,
-        "latestTurnover": 58381631.3,
+        "thirtyDaysTurnover": 3075738678.4,
+        "latestTurnover": 63230775.6,
         "todayStats": null
     },
     {
@@ -1757,8 +1780,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1922026534.42,
-        "latestTurnover": 42917325.4,
+        "thirtyDaysTurnover": 1872431850.82,
+        "latestTurnover": 22379116.2,
         "todayStats": null
     },
     {
@@ -1780,8 +1803,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 863975466.21,
-        "latestTurnover": 22769934.7,
+        "thirtyDaysTurnover": 873618809.21,
+        "latestTurnover": 25113028.4,
         "todayStats": null
     },
     {
@@ -1803,8 +1826,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1950062204.51,
-        "latestTurnover": 42539166.5,
+        "thirtyDaysTurnover": 1974671351.61,
+        "latestTurnover": 61479459.6,
         "todayStats": null
     },
     {
@@ -1826,8 +1849,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1366586915.16,
-        "latestTurnover": 31726608.5,
+        "thirtyDaysTurnover": 1327150035.66,
+        "latestTurnover": 30614643.9,
         "todayStats": null
     },
     {
@@ -1851,8 +1874,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 2343757362.9,
-        "latestTurnover": 66644653.800000004,
+        "thirtyDaysTurnover": 2356462908.1,
+        "latestTurnover": 75989823.2,
         "todayStats": null
     },
     {
@@ -1874,8 +1897,8 @@
             "averageShareTransferDays": 4,
             "averageCashDepositDays": 8.67
         },
-        "thirtyDaysTurnover": 1051779376.49,
-        "latestTurnover": 30013096.1,
+        "thirtyDaysTurnover": 1090304117.88,
+        "latestTurnover": 60907238.69,
         "todayStats": null
     },
     {
@@ -1897,8 +1920,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 4036279,
-        "latestTurnover": 586038.8,
+        "thirtyDaysTurnover": 4343905,
+        "latestTurnover": 319009,
         "todayStats": null
     },
     {
@@ -1922,8 +1945,8 @@
             "averageShareTransferDays": 4,
             "averageCashDepositDays": 4.6
         },
-        "thirtyDaysTurnover": 4664395957.8,
-        "latestTurnover": 102740832.8,
+        "thirtyDaysTurnover": 4652230529.3,
+        "latestTurnover": 117212565.4,
         "todayStats": null
     },
     {
@@ -1945,8 +1968,8 @@
             "averageShareTransferDays": 2.5,
             "averageCashDepositDays": 3.67
         },
-        "thirtyDaysTurnover": 3141354675.4,
-        "latestTurnover": 98457890.6,
+        "thirtyDaysTurnover": 3143070187.6,
+        "latestTurnover": 59591224,
         "todayStats": null
     },
     {
@@ -1968,8 +1991,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 613046503.4,
-        "latestTurnover": 128545934.5,
+        "thirtyDaysTurnover": 609611655.7,
+        "latestTurnover": 1445536.5,
         "todayStats": null
     },
     {
@@ -1991,32 +2014,9 @@
             "averageShareTransferDays": 11.08,
             "averageCashDepositDays": 8337
         },
-        "thirtyDaysTurnover": 6116636027.75,
-        "latestTurnover": 344711742.1,
-        "todayStats": {
-            "totalAmount": 344711742.1,
-            "buyAmount": 176661254.9,
-            "buyQuantity": 182328,
-            "buyTransactions": 793,
-            "buyQuantityPercentage": 1.64,
-            "sellAmount": 168050487.2,
-            "sellQuantity": 199827,
-            "sellTransactions": 589,
-            "sellQuantityPercentage": 1.8,
-            "matchingAmount": 965693.8,
-            "matchingQuantity": 909,
-            "matchingTransactions": 6,
-            "averageBuyRate": 968.92,
-            "averageSellRate": 840.98,
-            "topStock": {
-                "symbol": "RSML",
-                "name": "Reliance Spinning Mills Limited",
-                "iconUrl": "sharehub/images/2025/04/04/051045-reliance-spinning-mills-logo.png",
-                "totalAmount": 178035194.1,
-                "buyAmount": 110752432.1,
-                "sellAmount": 67282762
-            }
-        }
+        "thirtyDaysTurnover": 5978232849.05,
+        "latestTurnover": 71612125.6,
+        "todayStats": null
     },
     {
         "id": 187,
@@ -2037,8 +2037,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 170743779.8,
-        "latestTurnover": 5694495.1,
+        "thirtyDaysTurnover": 174903704.1,
+        "latestTurnover": 9016810.2,
         "todayStats": null
     },
     {
@@ -2060,8 +2060,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 45080306.8,
-        "latestTurnover": 1974366,
+        "thirtyDaysTurnover": 44168032.1,
+        "latestTurnover": 160822,
         "todayStats": null
     },
     {
@@ -2086,8 +2086,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1986585457.7,
-        "latestTurnover": 39141026.4,
+        "thirtyDaysTurnover": 1960614507.5,
+        "latestTurnover": 42931263,
         "todayStats": null
     },
     {
@@ -2109,8 +2109,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 2555682803.68,
-        "latestTurnover": 77597515.3,
+        "thirtyDaysTurnover": 2558771113.38,
+        "latestTurnover": 72639760.6,
         "todayStats": null
     },
     {
@@ -2132,8 +2132,8 @@
             "averageShareTransferDays": 4,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 1446244015.6,
-        "latestTurnover": 20638010.1,
+        "thirtyDaysTurnover": 1465743910.4,
+        "latestTurnover": 48198883.900000006,
         "todayStats": null
     },
     {
@@ -2155,8 +2155,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1479357295.6,
-        "latestTurnover": 37948592.9,
+        "thirtyDaysTurnover": 1460787026.3,
+        "latestTurnover": 24212698.6,
         "todayStats": null
     },
     {
@@ -2178,8 +2178,8 @@
             "averageShareTransferDays": 11,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 1699521065.5,
-        "latestTurnover": 33289681.4,
+        "thirtyDaysTurnover": 1711391731.3,
+        "latestTurnover": 55969092,
         "todayStats": null
     },
     {
@@ -2201,8 +2201,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 2
         },
-        "thirtyDaysTurnover": 1705800105.3,
-        "latestTurnover": 17952216.3,
+        "thirtyDaysTurnover": 1692282886.3,
+        "latestTurnover": 19520916.7,
         "todayStats": null
     },
     {
@@ -2224,8 +2224,8 @@
             "averageShareTransferDays": 9,
             "averageCashDepositDays": 9
         },
-        "thirtyDaysTurnover": 1214164893.5,
-        "latestTurnover": 18467154.6,
+        "thirtyDaysTurnover": 1222350004.1,
+        "latestTurnover": 41552151.7,
         "todayStats": null
     },
     {
@@ -2247,8 +2247,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 2.5
         },
-        "thirtyDaysTurnover": 523387555.4,
-        "latestTurnover": 13508238.5,
+        "thirtyDaysTurnover": 535147128.4,
+        "latestTurnover": 16369608.799999999,
         "todayStats": null
     },
     {
@@ -2270,8 +2270,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1413998673.9,
-        "latestTurnover": 32308539.1,
+        "thirtyDaysTurnover": 1431971168.6,
+        "latestTurnover": 36071999.400000006,
         "todayStats": null
     },
     {
@@ -2293,8 +2293,8 @@
             "averageShareTransferDays": 2.22,
             "averageCashDepositDays": 2.67
         },
-        "thirtyDaysTurnover": 899430250.2,
-        "latestTurnover": 16316801.399999999,
+        "thirtyDaysTurnover": 899234149.4,
+        "latestTurnover": 24443956.1,
         "todayStats": null
     },
     {
@@ -2316,8 +2316,8 @@
             "averageShareTransferDays": 2.5,
             "averageCashDepositDays": 13
         },
-        "thirtyDaysTurnover": 510029664.3,
-        "latestTurnover": 17758406.8,
+        "thirtyDaysTurnover": 510711029.4,
+        "latestTurnover": 14644778.7,
         "todayStats": null
     },
     {
@@ -2341,8 +2341,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1356073470.55,
-        "latestTurnover": 33942281.25,
+        "thirtyDaysTurnover": 1340815050.05,
+        "latestTurnover": 23586059.4,
         "todayStats": null
     },
     {
@@ -2364,8 +2364,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1519662021.4,
-        "latestTurnover": 76925094.7,
+        "thirtyDaysTurnover": 1502170642.5,
+        "latestTurnover": 51949578.7,
         "todayStats": null
     },
     {
@@ -2387,8 +2387,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 30720013.3,
-        "latestTurnover": 1255423,
+        "thirtyDaysTurnover": 34117932.3,
+        "latestTurnover": 4876607,
         "todayStats": null
     },
     {
@@ -2410,8 +2410,8 @@
             "averageShareTransferDays": 3.5,
             "averageCashDepositDays": 3.5
         },
-        "thirtyDaysTurnover": 3319759002.95,
-        "latestTurnover": 105473988.1,
+        "thirtyDaysTurnover": 3277380994.75,
+        "latestTurnover": 87430610.19999999,
         "todayStats": null
     },
     {
@@ -2435,8 +2435,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1436274176.03,
-        "latestTurnover": 33021003.7,
+        "thirtyDaysTurnover": 1445298128.83,
+        "latestTurnover": 42506151.1,
         "todayStats": null
     },
     {
@@ -2458,8 +2458,8 @@
             "averageShareTransferDays": 2,
             "averageCashDepositDays": 2
         },
-        "thirtyDaysTurnover": 1912923887.1,
-        "latestTurnover": 36474943,
+        "thirtyDaysTurnover": 1906688924,
+        "latestTurnover": 47517723.6,
         "todayStats": null
     },
     {
@@ -2481,8 +2481,8 @@
             "averageShareTransferDays": 1.67,
             "averageCashDepositDays": 2.67
         },
-        "thirtyDaysTurnover": 586898717.3,
-        "latestTurnover": 8433865.2,
+        "thirtyDaysTurnover": 570355562.2,
+        "latestTurnover": 14365184,
         "todayStats": null
     },
     {
@@ -2504,8 +2504,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 398162191.3,
-        "latestTurnover": 3014883.7,
+        "thirtyDaysTurnover": 391436800.2,
+        "latestTurnover": 2149138,
         "todayStats": null
     },
     {
@@ -2527,8 +2527,8 @@
             "averageShareTransferDays": 3.5,
             "averageCashDepositDays": 4
         },
-        "thirtyDaysTurnover": 1129962727.7,
-        "latestTurnover": 24300106.1,
+        "thirtyDaysTurnover": 1104405286.2,
+        "latestTurnover": 17956547.3,
         "todayStats": null
     },
     {
@@ -2550,8 +2550,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 1347388617.5,
-        "latestTurnover": 47453624.099999994,
+        "thirtyDaysTurnover": 1315004308.5,
+        "latestTurnover": 24537699.4,
         "todayStats": null
     },
     {
@@ -2573,8 +2573,8 @@
             "averageShareTransferDays": 3,
             "averageCashDepositDays": 3
         },
-        "thirtyDaysTurnover": 2079232477.97,
-        "latestTurnover": 46186034.2,
+        "thirtyDaysTurnover": 2099864604.87,
+        "latestTurnover": 52550173.400000006,
         "todayStats": null
     }
 ]
