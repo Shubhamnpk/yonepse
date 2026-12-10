@@ -1,5 +1,12 @@
 [
     {
+        "businessDate": "2026-12-10",
+        "totalTurnover": 962536911.42,
+        "totalTradedShares": 2402600,
+        "totalTransactions": 10532,
+        "tradedScrips": 315
+    },
+    {
         "businessDate": "2026-12-09",
         "totalTurnover": 3192854194.85,
         "totalTradedShares": 8390074,
@@ -1601,12 +1608,5 @@
         "totalTradedShares": 8647948,
         "totalTransactions": 91394,
         "tradedScrips": 329
-    },
-    {
-        "businessDate": "2025-12-09",
-        "totalTurnover": 3755027795.93,
-        "totalTradedShares": 8742084,
-        "totalTransactions": 62665,
-        "tradedScrips": 331
     }
 ]
