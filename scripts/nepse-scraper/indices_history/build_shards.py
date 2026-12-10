@@ -164,7 +164,9 @@ def history_row_values(row):
     if not isinstance(row, dict):
         return None
     close = normalize_number(row.get("closingIndex"))
-    if close is None:
+    # NEPSE reports closingIndex 0 for the current day until the market closes.
+    # Writing that as a close made the tape show 0 and a fake -100% all day.
+    if close is None or close <= 0:
         return None
     return [
         close,

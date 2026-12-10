@@ -1395,20 +1395,34 @@ def scrape_all_official_data(
             write_json(os.path.join(market_dir, 'sector_indices.json'), sector_indices)
 
             # 4a. Monthly index history shards.
-            # Only worth doing when a new trading date appeared: the history API
-            # ignores start/end and returns ~1 year, so this is an upsert over a
-            # rolling window. Isolated so a failure never breaks the market run.
-            if ltp_new_date:
+            # Only worth doing when a new trading date appeared, or once more
+            # after the close: the first run of the day happens while the
+            # history API still reports closingIndex 0, so the day is only
+            # finalized by a second pass. The history API ignores start/end
+            # and returns ~1 year, so this is an upsert over a rolling window.
+            # Isolated so a failure never breaks the market run.
+            index_status = ltp_history_latest_status()
+            index_manifest = load_json_object(
+                os.path.join(data_dir, 'indices', 'manifest.json')
+            ) or {}
+            index_needs_final = (
+                index_status == 'final'
+                and index_manifest.get('latestStatus') != 'final'
+            )
+            if ltp_new_date or index_needs_final:
                 try:
                     from indices_history.build_shards import backfill as build_index_shards
-                    print("Updating monthly index history shards...")
+                    print(
+                        "Updating monthly index history shards "
+                        f"({index_status})."
+                    )
                     now_npt_date = datetime.now(NPT).date()
                     index_result = build_index_shards(
                         output_dir=os.path.join(data_dir, 'indices'),
                         start=(now_npt_date - timedelta(days=45)).isoformat(),
                         end=now_npt_date.isoformat(),
                         data_dir=data_dir,
-                        latest_status=ltp_history_latest_status(),
+                        latest_status=index_status,
                     )
                     print(
                         "Index shards updated:"
@@ -1418,7 +1432,7 @@ def scrape_all_official_data(
                 except Exception as exc:
                     print(f"Index history refresh failed (market data unaffected): {exc}")
             else:
-                print("Skipping index history refresh (no new LTP date this run).")
+                print("Skipping index history refresh (latest index date already final).")
 
             # 4b. Sector-wise Company Codes
             print("Fetching sector-wise company codes...")

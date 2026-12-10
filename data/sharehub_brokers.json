@@ -1,233 +1,303 @@
 {
-    "scrapedAt": "2026-10-11T12:26:12.350633",
+    "scrapedAt": "2026-12-10T08:39:39.100632",
     "marketSummaryToday": {
-        "date": "2026-10-09",
-        "totalAmount": 4837723076.79,
-        "totalQuantity": 12905942,
-        "totalTransactions": 52044
+        "date": "2026-12-09",
+        "totalAmount": 3192854194.85,
+        "totalQuantity": 8390074,
+        "totalTransactions": 34012
     },
     "enrichment": {
         "58": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/28/094237-naasa-securities-broker-58-logo.png",
             "rating": {
-                "averageRating": 3.7,
-                "totalRatings": 134,
-                "averageShareTransferDays": 3.39,
-                "averageCashDepositDays": 4.81
+                "averageRating": 3.77,
+                "totalRatings": 149,
+                "averageShareTransferDays": 3.43,
+                "averageCashDepositDays": 4.74
             },
-            "thirtyDaysTurnover": 20912069871.9,
-            "latestTurnover": 744906931.5699999,
+            "thirtyDaysTurnover": 24306394858.28,
+            "latestTurnover": 330916699.20000005,
             "todayStats": {
-                "totalAmount": 744906931.5699999,
-                "buyAmount": 345829621.62,
-                "buyQuantity": 901507,
-                "buyTransactions": 5310,
-                "buyQuantityPercentage": 6.99,
-                "sellAmount": 399077309.95,
-                "sellQuantity": 1077639,
-                "sellTransactions": 5438,
-                "sellQuantityPercentage": 8.35,
-                "matchingAmount": 22945969.25,
-                "matchingQuantity": 62869,
-                "matchingTransactions": 621,
-                "averageBuyRate": 383.61,
-                "averageSellRate": 370.33,
+                "totalAmount": 330916699.20000005,
+                "buyAmount": 173692646.9,
+                "buyQuantity": 417049,
+                "buyTransactions": 3400,
+                "buyQuantityPercentage": 4.97,
+                "sellAmount": 157224052.3,
+                "sellQuantity": 360346,
+                "sellTransactions": 3074,
+                "sellQuantityPercentage": 4.29,
+                "matchingAmount": 10868945.8,
+                "matchingQuantity": 24635,
+                "matchingTransactions": 364,
+                "averageBuyRate": 416.48,
+                "averageSellRate": 436.31,
                 "topStock": {
-                    "symbol": "NHPC",
-                    "name": "National Hydro Power Company Limited",
-                    "iconUrl": "sharehub/icons/2024/08/06/105307-nhpc-logo.png",
-                    "totalAmount": 35555169.5,
-                    "buyAmount": 31251914.9,
-                    "sellAmount": 4303254.6
-                }
-            }
-        },
-        "42": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-42-sani-securities-company-ltd.png",
-            "rating": {
-                "averageRating": 4.69,
-                "totalRatings": 36,
-                "averageShareTransferDays": 2.5,
-                "averageCashDepositDays": 3.08
-            },
-            "thirtyDaysTurnover": 10546692213.82,
-            "latestTurnover": 368982507.03999996,
-            "todayStats": {
-                "totalAmount": 368982507.03999996,
-                "buyAmount": 158606938.34,
-                "buyQuantity": 379002,
-                "buyTransactions": 2325,
-                "buyQuantityPercentage": 2.94,
-                "sellAmount": 210375568.7,
-                "sellQuantity": 521185,
-                "sellTransactions": 2614,
-                "sellQuantityPercentage": 4.04,
-                "matchingAmount": 13727804.9,
-                "matchingQuantity": 27874,
-                "matchingTransactions": 123,
-                "averageBuyRate": 418.49,
-                "averageSellRate": 403.65,
-                "topStock": {
-                    "symbol": "NGPL",
-                    "name": "Ngadi Group Power Ltd.",
-                    "iconUrl": "sharehub/icons/2024/01/12/090043-ngpl.png",
-                    "totalAmount": 9045078.5,
-                    "buyAmount": 8838823.5,
-                    "sellAmount": 206255
-                }
-            }
-        },
-        "45": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-45-imperial-securities-company-pvt-ltd.png",
-            "rating": {
-                "averageRating": 3.74,
-                "totalRatings": 27,
-                "averageShareTransferDays": 2.63,
-                "averageCashDepositDays": 4.41
-            },
-            "thirtyDaysTurnover": 9940138576.55,
-            "latestTurnover": 312283568.01,
-            "todayStats": {
-                "totalAmount": 312283568.01,
-                "buyAmount": 141301112.2,
-                "buyQuantity": 483893,
-                "buyTransactions": 1749,
-                "buyQuantityPercentage": 3.75,
-                "sellAmount": 170982455.81,
-                "sellQuantity": 505279,
-                "sellTransactions": 2188,
-                "sellQuantityPercentage": 3.92,
-                "matchingAmount": 6505354.2,
-                "matchingQuantity": 22949,
-                "matchingTransactions": 74,
-                "averageBuyRate": 292.01,
-                "averageSellRate": 338.39,
-                "topStock": {
-                    "symbol": "BHL",
-                    "name": "Balephi Hydropower Limited",
-                    "iconUrl": "sharehub/images/2024/12/23/083916-balephi-hydropower-limited-logo.png",
-                    "totalAmount": 27218485.200000003,
-                    "buyAmount": 23014289.1,
-                    "sellAmount": 4204196.1
-                }
-            }
-        },
-        "49": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-49-online-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.36,
-                "totalRatings": 39,
-                "averageShareTransferDays": 3.46,
-                "averageCashDepositDays": 4.21
-            },
-            "thirtyDaysTurnover": 9230487102.11,
-            "latestTurnover": 312832475.8,
-            "todayStats": {
-                "totalAmount": 312832475.8,
-                "buyAmount": 130065120.2,
-                "buyQuantity": 353869,
-                "buyTransactions": 1615,
-                "buyQuantityPercentage": 2.74,
-                "sellAmount": 182767355.6,
-                "sellQuantity": 499177,
-                "sellTransactions": 2374,
-                "sellQuantityPercentage": 3.87,
-                "matchingAmount": 6325638.9,
-                "matchingQuantity": 22167,
-                "matchingTransactions": 84,
-                "averageBuyRate": 367.55,
-                "averageSellRate": 366.14,
-                "topStock": {
-                    "symbol": "EBL",
-                    "name": "Everest Bank Limited",
-                    "iconUrl": "sharehub/images/2024/09/07/035638-ebl-logo.png",
-                    "totalAmount": 8420159.6,
-                    "buyAmount": 7054431.6,
-                    "sellAmount": 1365728
+                    "symbol": "NFS",
+                    "name": "Nepal Finance Ltd.",
+                    "iconUrl": "sharehub/icons/2024/08/04/084447-nfs-logo.png",
+                    "totalAmount": 9546104.6,
+                    "buyAmount": 7979273.1,
+                    "sellAmount": 1566831.5
                 }
             }
         },
         "34": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-34-vision-securities-pvt-ltd.png",
             "rating": {
-                "averageRating": 2.02,
-                "totalRatings": 40,
-                "averageShareTransferDays": 4.25,
-                "averageCashDepositDays": 10.88
+                "averageRating": 2.05,
+                "totalRatings": 41,
+                "averageShareTransferDays": 4.2,
+                "averageCashDepositDays": 10.73
             },
-            "thirtyDaysTurnover": 8893941194.81,
-            "latestTurnover": 318726818.78,
+            "thirtyDaysTurnover": 10983916898.87,
+            "latestTurnover": 191874008,
             "todayStats": {
-                "totalAmount": 318726818.78,
-                "buyAmount": 145732126.48,
-                "buyQuantity": 404954,
-                "buyTransactions": 1690,
-                "buyQuantityPercentage": 3.14,
-                "sellAmount": 172994692.3,
-                "sellQuantity": 401704,
-                "sellTransactions": 2127,
-                "sellQuantityPercentage": 3.11,
-                "matchingAmount": 8047218.8,
-                "matchingQuantity": 20411,
-                "matchingTransactions": 63,
-                "averageBuyRate": 359.87,
-                "averageSellRate": 430.65,
+                "totalAmount": 191874008,
+                "buyAmount": 70066239.9,
+                "buyQuantity": 191770,
+                "buyTransactions": 1013,
+                "buyQuantityPercentage": 2.29,
+                "sellAmount": 121807768.1,
+                "sellQuantity": 318858,
+                "sellTransactions": 1365,
+                "sellQuantityPercentage": 3.8,
+                "matchingAmount": 813117.5,
+                "matchingQuantity": 2273,
+                "matchingTransactions": 29,
+                "averageBuyRate": 365.37,
+                "averageSellRate": 382.01,
                 "topStock": {
-                    "symbol": "KBL",
-                    "name": "Kumari Bank Limited",
-                    "iconUrl": "sharehub/icons/2024/08/18/074600-kbl-logo.png",
-                    "totalAmount": 19580851.8,
-                    "buyAmount": 15214323,
-                    "sellAmount": 4366528.8
+                    "symbol": "MKHL",
+                    "name": "Mai Khola Hydropower Limited",
+                    "iconUrl": "sharehub/images/2024/08/28/102120-mkhl-logo.png",
+                    "totalAmount": 2287140,
+                    "buyAmount": 2282310,
+                    "sellAmount": 4830
                 }
             }
         },
         "44": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-44-dynamic-money-managers-securities-pvt-ltd.png",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 3,
-                "averageShareTransferDays": 1.67,
-                "averageCashDepositDays": 2.67
+                "averageRating": 4.8,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3.6,
+                "averageCashDepositDays": 4.2
             },
-            "thirtyDaysTurnover": 8327089554.47,
-            "latestTurnover": 288532589.2,
+            "thirtyDaysTurnover": 10439220571.1,
+            "latestTurnover": 252701049.5,
             "todayStats": {
-                "totalAmount": 288532589.2,
-                "buyAmount": 144751866.5,
-                "buyQuantity": 382132,
-                "buyTransactions": 1303,
-                "buyQuantityPercentage": 2.96,
-                "sellAmount": 143780722.7,
-                "sellQuantity": 402584,
-                "sellTransactions": 816,
-                "sellQuantityPercentage": 3.12,
-                "matchingAmount": 10562484.9,
-                "matchingQuantity": 21075,
-                "matchingTransactions": 22,
-                "averageBuyRate": 378.8,
-                "averageSellRate": 357.14,
+                "totalAmount": 252701049.5,
+                "buyAmount": 152626223.7,
+                "buyQuantity": 385475,
+                "buyTransactions": 714,
+                "buyQuantityPercentage": 4.59,
+                "sellAmount": 100074825.8,
+                "sellQuantity": 252919,
+                "sellTransactions": 676,
+                "sellQuantityPercentage": 3.01,
+                "matchingAmount": 34778106.3,
+                "matchingQuantity": 86946,
+                "matchingTransactions": 26,
+                "averageBuyRate": 395.94,
+                "averageSellRate": 395.68,
                 "topStock": {
-                    "symbol": "NGPL",
-                    "name": "Ngadi Group Power Ltd.",
-                    "iconUrl": "sharehub/icons/2024/01/12/090043-ngpl.png",
-                    "totalAmount": 11752532.8,
-                    "buyAmount": 10978113.8,
-                    "sellAmount": 774419
+                    "symbol": "NMB",
+                    "name": "NMB Bank Limited",
+                    "iconUrl": "sharehub/icons/2024/08/15/102148-nmb-logo.png",
+                    "totalAmount": 14379585.8,
+                    "buyAmount": 14372569.8,
+                    "sellAmount": 7016
+                }
+            }
+        },
+        "42": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-42-sani-securities-company-ltd.png",
+            "rating": {
+                "averageRating": 4.62,
+                "totalRatings": 47,
+                "averageShareTransferDays": 2.36,
+                "averageCashDepositDays": 3.43
+            },
+            "thirtyDaysTurnover": 10269280504.5,
+            "latestTurnover": 229561123.5,
+            "todayStats": {
+                "totalAmount": 229561123.5,
+                "buyAmount": 131072833.1,
+                "buyQuantity": 333098,
+                "buyTransactions": 1785,
+                "buyQuantityPercentage": 3.97,
+                "sellAmount": 98488290.4,
+                "sellQuantity": 301508,
+                "sellTransactions": 1532,
+                "sellQuantityPercentage": 3.59,
+                "matchingAmount": 2146350.6,
+                "matchingQuantity": 5447,
+                "matchingTransactions": 74,
+                "averageBuyRate": 393.5,
+                "averageSellRate": 326.65,
+                "topStock": {
+                    "symbol": "CZBIL",
+                    "name": "Citizens Bank International Limited",
+                    "iconUrl": "sharehub/images/2024/12/26/012250-citizens-bank-logo.png",
+                    "totalAmount": 8026615.4,
+                    "buyAmount": 7821124.4,
+                    "sellAmount": 205491
+                }
+            }
+        },
+        "45": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-45-imperial-securities-company-pvt-ltd.png",
+            "rating": {
+                "averageRating": 3.87,
+                "totalRatings": 30,
+                "averageShareTransferDays": 3.03,
+                "averageCashDepositDays": 4.73
+            },
+            "thirtyDaysTurnover": 10145438520.77,
+            "latestTurnover": 179833920.39999998,
+            "todayStats": {
+                "totalAmount": 179833920.39999998,
+                "buyAmount": 80435863.1,
+                "buyQuantity": 196703,
+                "buyTransactions": 1137,
+                "buyQuantityPercentage": 2.34,
+                "sellAmount": 99398057.3,
+                "sellQuantity": 254605,
+                "sellTransactions": 1313,
+                "sellQuantityPercentage": 3.03,
+                "matchingAmount": 3546111.7,
+                "matchingQuantity": 10347,
+                "matchingTransactions": 47,
+                "averageBuyRate": 408.92,
+                "averageSellRate": 390.4,
+                "topStock": {
+                    "symbol": "RADHI",
+                    "name": "Radhi Bidyut Company Ltd",
+                    "iconUrl": "sharehub/icons/2024/01/12/090103-radhi.png",
+                    "totalAmount": 5434357.2,
+                    "buyAmount": 4060510.2,
+                    "sellAmount": 1373847
+                }
+            }
+        },
+        "49": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-49-online-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.29,
+                "totalRatings": 41,
+                "averageShareTransferDays": 3.63,
+                "averageCashDepositDays": 4.41
+            },
+            "thirtyDaysTurnover": 9191294428.98,
+            "latestTurnover": 321983266.79999995,
+            "todayStats": {
+                "totalAmount": 321983266.79999995,
+                "buyAmount": 137572110.2,
+                "buyQuantity": 296125,
+                "buyTransactions": 1188,
+                "buyQuantityPercentage": 3.53,
+                "sellAmount": 184411156.6,
+                "sellQuantity": 458987,
+                "sellTransactions": 1566,
+                "sellQuantityPercentage": 5.47,
+                "matchingAmount": 56350575.1,
+                "matchingQuantity": 102049,
+                "matchingTransactions": 63,
+                "averageBuyRate": 464.57,
+                "averageSellRate": 401.78,
+                "topStock": {
+                    "symbol": "SHIVM",
+                    "name": "SHIVAM CEMENTS LTD",
+                    "iconUrl": "sharehub/icons/2024/08/08/064254-shivm-logo.png",
+                    "totalAmount": 9522601.1,
+                    "buyAmount": 6755687.7,
+                    "sellAmount": 2766913.4
+                }
+            }
+        },
+        "17": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-17-abc-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.7,
+                "totalRatings": 10,
+                "averageShareTransferDays": 5.6,
+                "averageCashDepositDays": 5.6
+            },
+            "thirtyDaysTurnover": 8496525831.85,
+            "latestTurnover": 139786785.38,
+            "todayStats": null
+        },
+        "33": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-33-dakshinkali-investment-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 10,
+                "averageShareTransferDays": 2.2,
+                "averageCashDepositDays": 10002.4
+            },
+            "thirtyDaysTurnover": 8171616771,
+            "latestTurnover": 263012042,
+            "todayStats": {
+                "totalAmount": 263012042,
+                "buyAmount": 112823149.8,
+                "buyQuantity": 314973,
+                "buyTransactions": 344,
+                "buyQuantityPercentage": 3.75,
+                "sellAmount": 150188892.2,
+                "sellQuantity": 374912,
+                "sellTransactions": 560,
+                "sellQuantityPercentage": 4.47,
+                "matchingAmount": 52857123,
+                "matchingQuantity": 146499,
+                "matchingTransactions": 14,
+                "averageBuyRate": 358.2,
+                "averageSellRate": 400.6,
+                "topStock": {
+                    "symbol": "SANIMA",
+                    "name": "Sanima Bank Limited",
+                    "iconUrl": "sharehub/images/2025/08/05/061149-sanma-bank-logo.png",
+                    "totalAmount": 9995957.5,
+                    "buyAmount": 9591528,
+                    "sellAmount": 404429.5
                 }
             }
         },
         "48": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-48-trishakti-securities-public-limited.png",
             "rating": {
-                "averageRating": 3.33,
+                "averageRating": 3.08,
                 "totalRatings": 12,
-                "averageShareTransferDays": 3.83,
-                "averageCashDepositDays": 4.17
+                "averageShareTransferDays": 4.08,
+                "averageCashDepositDays": 4.58
             },
-            "thirtyDaysTurnover": 7383742839.08,
-            "latestTurnover": 221167109.68,
-            "todayStats": null
+            "thirtyDaysTurnover": 8013023719.93,
+            "latestTurnover": 196652401.1,
+            "todayStats": {
+                "totalAmount": 196652401.1,
+                "buyAmount": 67045535.5,
+                "buyQuantity": 172198,
+                "buyTransactions": 904,
+                "buyQuantityPercentage": 2.05,
+                "sellAmount": 129606865.6,
+                "sellQuantity": 330475,
+                "sellTransactions": 1295,
+                "sellQuantityPercentage": 3.94,
+                "matchingAmount": 2586933,
+                "matchingQuantity": 5617,
+                "matchingTransactions": 41,
+                "averageBuyRate": 389.35,
+                "averageSellRate": 392.18,
+                "topStock": {
+                    "symbol": "NHPC",
+                    "name": "National Hydro Power Company Limited",
+                    "iconUrl": "sharehub/icons/2024/08/06/105307-nhpc-logo.png",
+                    "totalAmount": 4128748,
+                    "buyAmount": 4128748,
+                    "sellAmount": 0
+                }
+            }
         },
         "38": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-38-dipshikha-dhitopatra-karobar-co-pvt-ltd.png",
@@ -237,69 +307,56 @@
                 "averageShareTransferDays": 2.8,
                 "averageCashDepositDays": 5.97
             },
-            "thirtyDaysTurnover": 7376490347.87,
-            "latestTurnover": 199559788,
-            "todayStats": null
-        },
-        "17": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-17-abc-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 8,
-                "averageShareTransferDays": 6.62,
-                "averageCashDepositDays": 6.62
-            },
-            "thirtyDaysTurnover": 6806396122.37,
-            "latestTurnover": 207694920,
-            "todayStats": null
-        },
-        "57": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-57-aryatara-investment-securities.png",
-            "rating": {
-                "averageRating": 2.68,
-                "totalRatings": 25,
-                "averageShareTransferDays": 3.72,
-                "averageCashDepositDays": 7.08
-            },
-            "thirtyDaysTurnover": 6368159835.77,
-            "latestTurnover": 196489463.55,
+            "thirtyDaysTurnover": 7781174140.86,
+            "latestTurnover": 140471763.1,
             "todayStats": null
         },
         "14": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-14-nepal-stock-house-pvt-ltd.png",
             "rating": {
                 "averageRating": 5,
-                "totalRatings": 6,
-                "averageShareTransferDays": 4.17,
-                "averageCashDepositDays": 4.17
+                "totalRatings": 10,
+                "averageShareTransferDays": 4.9,
+                "averageCashDepositDays": 4.9
             },
-            "thirtyDaysTurnover": 6345814600.36,
-            "latestTurnover": 166917517.5,
+            "thirtyDaysTurnover": 7556469054.91,
+            "latestTurnover": 159354675,
             "todayStats": null
         },
-        "77": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012504-broker-77-nabil-securities-ltd.jpeg",
+        "57": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-57-aryatara-investment-securities.png",
             "rating": {
-                "averageRating": 4.91,
-                "totalRatings": 11,
-                "averageShareTransferDays": 11.18,
-                "averageCashDepositDays": 9094
+                "averageRating": 2.77,
+                "totalRatings": 26,
+                "averageShareTransferDays": 3.65,
+                "averageCashDepositDays": 6.88
             },
-            "thirtyDaysTurnover": 5873526239.78,
-            "latestTurnover": 109040964.52,
-            "todayStats": null
-        },
-        "33": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-33-dakshinkali-investment-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 9,
-                "averageShareTransferDays": 2.33,
-                "averageCashDepositDays": 11113.67
-            },
-            "thirtyDaysTurnover": 5817811158.01,
-            "latestTurnover": 203131032.9,
-            "todayStats": null
+            "thirtyDaysTurnover": 6374966265.17,
+            "latestTurnover": 166191079.39999998,
+            "todayStats": {
+                "totalAmount": 166191079.39999998,
+                "buyAmount": 86964099.8,
+                "buyQuantity": 173902,
+                "buyTransactions": 1090,
+                "buyQuantityPercentage": 2.07,
+                "sellAmount": 79226979.6,
+                "sellQuantity": 187136,
+                "sellTransactions": 1117,
+                "sellQuantityPercentage": 2.23,
+                "matchingAmount": 9239906.3,
+                "matchingQuantity": 10326,
+                "matchingTransactions": 47,
+                "averageBuyRate": 500.08,
+                "averageSellRate": 423.37,
+                "topStock": {
+                    "symbol": "SHL",
+                    "name": "Soaltee Hotel Limited",
+                    "iconUrl": "sharehub/images/2024/11/21/123030-soaltee-logo.png",
+                    "totalAmount": 9099740,
+                    "buyAmount": 9043590,
+                    "sellAmount": 56150
+                }
+            }
         },
         "35": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-35-kohinoor-investment-securities-pvt-ltd.png",
@@ -309,79 +366,45 @@
                 "averageShareTransferDays": 2.83,
                 "averageCashDepositDays": 3.89
             },
-            "thirtyDaysTurnover": 5306034964.39,
-            "latestTurnover": 178875009.6,
+            "thirtyDaysTurnover": 5992916503.94,
+            "latestTurnover": 140517916.2,
             "todayStats": null
         },
-        "32": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-32-premier-securities-company-ltd.png",
+        "77": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012504-broker-77-nabil-securities-ltd.jpeg",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 7,
-                "averageShareTransferDays": 2.43,
-                "averageCashDepositDays": 3
+                "averageRating": 4.83,
+                "totalRatings": 12,
+                "averageShareTransferDays": 11.08,
+                "averageCashDepositDays": 8337
             },
-            "thirtyDaysTurnover": 5290104032.87,
-            "latestTurnover": 274332957.73,
-            "todayStats": {
-                "totalAmount": 274332957.73,
-                "buyAmount": 134097541.78,
-                "buyQuantity": 430205,
-                "buyTransactions": 1080,
-                "buyQuantityPercentage": 3.33,
-                "sellAmount": 140235415.95,
-                "sellQuantity": 302533,
-                "sellTransactions": 1195,
-                "sellQuantityPercentage": 2.34,
-                "matchingAmount": 7353796.5,
-                "matchingQuantity": 14391,
-                "matchingTransactions": 25,
-                "averageBuyRate": 311.71,
-                "averageSellRate": 463.54,
-                "topStock": {
-                    "symbol": "GHL",
-                    "name": "Ghalemdi Hydro Limited",
-                    "iconUrl": "sharehub/images/2024/12/02/053622-ghalemdi-hydropower-limited-logo.png",
-                    "totalAmount": 38141455.199999996,
-                    "buyAmount": 34809145.3,
-                    "sellAmount": 3332309.9
-                }
-            }
+            "thirtyDaysTurnover": 5936247501.55,
+            "latestTurnover": 55607763.599999994,
+            "todayStats": null
         },
         "4": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012045-broker-4-opal-securities-investment-pvt-ltd.png",
             "rating": {
-                "averageRating": 4.84,
-                "totalRatings": 32,
-                "averageShareTransferDays": 3.03,
-                "averageCashDepositDays": 3.16
+                "averageRating": 4.76,
+                "totalRatings": 33,
+                "averageShareTransferDays": 2.97,
+                "averageCashDepositDays": 3.12
             },
-            "thirtyDaysTurnover": 4965627426.02,
-            "latestTurnover": 314271034.4,
-            "todayStats": {
-                "totalAmount": 314271034.4,
-                "buyAmount": 198113687.9,
-                "buyQuantity": 528993,
-                "buyTransactions": 1320,
-                "buyQuantityPercentage": 4.1,
-                "sellAmount": 116157346.5,
-                "sellQuantity": 395900,
-                "sellTransactions": 888,
-                "sellQuantityPercentage": 3.07,
-                "matchingAmount": 13270583.7,
-                "matchingQuantity": 34319,
-                "matchingTransactions": 25,
-                "averageBuyRate": 374.51,
-                "averageSellRate": 293.4,
-                "topStock": {
-                    "symbol": "SBL",
-                    "name": "Siddhartha Bank Limited",
-                    "iconUrl": "sharehub/images/2025/01/08/070230-siddharth-bank-logo.png",
-                    "totalAmount": 26010840,
-                    "buyAmount": 22761215,
-                    "sellAmount": 3249625
-                }
-            }
+            "thirtyDaysTurnover": 5887313767.43,
+            "latestTurnover": 114478405.60000001,
+            "todayStats": null
+        },
+        "39": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-39-sumeru-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 6,
+                "averageShareTransferDays": 2.33,
+                "averageCashDepositDays": 3.33
+            },
+            "thirtyDaysTurnover": 5534463914.39,
+            "latestTurnover": 131813643.80000001,
+            "todayStats": null
         },
         "62": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012458-broker-62-capital-max-securities-ltd.png",
@@ -391,8 +414,32 @@
                 "averageShareTransferDays": 18.6,
                 "averageCashDepositDays": 17.6
             },
-            "thirtyDaysTurnover": 4792656758.7,
-            "latestTurnover": 156882378.1,
+            "thirtyDaysTurnover": 5222575613.28,
+            "latestTurnover": 92597163.6,
+            "todayStats": null
+        },
+        "32": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-32-premier-securities-company-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 8,
+                "averageShareTransferDays": 2.38,
+                "averageCashDepositDays": 2.88
+            },
+            "thirtyDaysTurnover": 4987019950.88,
+            "latestTurnover": 131794158.4,
+            "todayStats": null
+        },
+        "50": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-50-crystal-kanchanjanga-securites-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3.2,
+                "averageCashDepositDays": 3.4
+            },
+            "thirtyDaysTurnover": 4904857279.14,
+            "latestTurnover": 65992748.34,
             "todayStats": null
         },
         "74": {
@@ -403,222 +450,20 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 4.6
             },
-            "thirtyDaysTurnover": 4427954670.03,
-            "latestTurnover": 140955779.60000002,
-            "todayStats": null
-        },
-        "56": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-56-sri-hari-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.23,
-                "totalRatings": 13,
-                "averageShareTransferDays": 3.08,
-                "averageCashDepositDays": 4.54
-            },
-            "thirtyDaysTurnover": 4329096259.33,
-            "latestTurnover": 241104072.4,
-            "todayStats": {
-                "totalAmount": 241104072.4,
-                "buyAmount": 131554848.4,
-                "buyQuantity": 259705,
-                "buyTransactions": 860,
-                "buyQuantityPercentage": 2.01,
-                "sellAmount": 109549224,
-                "sellQuantity": 219909,
-                "sellTransactions": 818,
-                "sellQuantityPercentage": 1.7,
-                "matchingAmount": 496921.5,
-                "matchingQuantity": 1338,
-                "matchingTransactions": 10,
-                "averageBuyRate": 506.55,
-                "averageSellRate": 498.16,
-                "topStock": {
-                    "symbol": "HDL",
-                    "name": "Himalayan Distillery Limited",
-                    "iconUrl": "sharehub/images/2025/02/11/064656-himalayan-distillery-logo.png",
-                    "totalAmount": 40939075.5,
-                    "buyAmount": 26792654.6,
-                    "sellAmount": 14146420.9
-                }
-            }
-        },
-        "39": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-39-sumeru-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 5,
-                "averageShareTransferDays": 2.4,
-                "averageCashDepositDays": 3.6
-            },
-            "thirtyDaysTurnover": 4114318509.78,
-            "latestTurnover": 158596958.3,
+            "thirtyDaysTurnover": 4635556679.4,
+            "latestTurnover": 80531901.4,
             "todayStats": null
         },
         "6": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012449-broker-6-agrawal-securities-pvt-ltd.png",
             "rating": {
-                "averageRating": 4.59,
-                "totalRatings": 22,
-                "averageShareTransferDays": 1.77,
-                "averageCashDepositDays": 2.82
+                "averageRating": 4.48,
+                "totalRatings": 23,
+                "averageShareTransferDays": 1.74,
+                "averageCashDepositDays": 2.74
             },
-            "thirtyDaysTurnover": 3790360957.21,
-            "latestTurnover": 105582221,
-            "todayStats": null
-        },
-        "28": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-28-shree-krishna-securities-ltd.png",
-            "rating": {
-                "averageRating": 4,
-                "totalRatings": 3,
-                "averageShareTransferDays": 6.67,
-                "averageCashDepositDays": 7
-            },
-            "thirtyDaysTurnover": 3711158914.19,
-            "latestTurnover": 227937002.95,
-            "todayStats": {
-                "totalAmount": 227937002.95,
-                "buyAmount": 113323086.09,
-                "buyQuantity": 277418,
-                "buyTransactions": 771,
-                "buyQuantityPercentage": 2.15,
-                "sellAmount": 114613916.86,
-                "sellQuantity": 370054,
-                "sellTransactions": 619,
-                "sellQuantityPercentage": 2.87,
-                "matchingAmount": 2364180.5,
-                "matchingQuantity": 8960,
-                "matchingTransactions": 6,
-                "averageBuyRate": 408.49,
-                "averageSellRate": 309.72,
-                "topStock": {
-                    "symbol": "GBIME",
-                    "name": "Global IME Bank Limited",
-                    "iconUrl": "sharehub/icons/2024/08/07/020459-gbime-logo.png",
-                    "totalAmount": 31507470.5,
-                    "buyAmount": 30494520.5,
-                    "sellAmount": 1012950
-                }
-            }
-        },
-        "50": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-50-crystal-kanchanjanga-securites-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 5,
-                "averageShareTransferDays": 3.2,
-                "averageCashDepositDays": 3.4
-            },
-            "thirtyDaysTurnover": 3646634441.4,
-            "latestTurnover": 142259228.2,
-            "todayStats": null
-        },
-        "64": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012459-broker-64-sun-securities-pvt-ltd.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 19,
-                "averageShareTransferDays": 1.95,
-                "averageCashDepositDays": 2.68
-            },
-            "thirtyDaysTurnover": 3598783007.23,
-            "latestTurnover": 59341193,
-            "todayStats": null
-        },
-        "16": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-16-primo-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.78,
-                "totalRatings": 9,
-                "averageShareTransferDays": 2.33,
-                "averageCashDepositDays": 2.89
-            },
-            "thirtyDaysTurnover": 3496172409.18,
-            "latestTurnover": 99581847.80000001,
-            "todayStats": null
-        },
-        "41": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-41-linch-stock-market-ltd.png",
-            "rating": {
-                "averageRating": 4.35,
-                "totalRatings": 17,
-                "averageShareTransferDays": 2.94,
-                "averageCashDepositDays": 2.88
-            },
-            "thirtyDaysTurnover": 3450236810.01,
-            "latestTurnover": 85042110.05000001,
-            "todayStats": null
-        },
-        "26": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-26-asian-securities-private-ltd.png",
-            "rating": {
-                "averageRating": 4.67,
-                "totalRatings": 6,
-                "averageShareTransferDays": 3.33,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 3159025346.62,
-            "latestTurnover": 119094187.30000001,
-            "todayStats": null
-        },
-        "52": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-52-sundhara-securities-limited.png",
-            "rating": {
-                "averageRating": 4.36,
-                "totalRatings": 14,
-                "averageShareTransferDays": 2.64,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 3151348645.18,
-            "latestTurnover": 82579541.18,
-            "todayStats": null
-        },
-        "25": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-25-sweta-securities-private-limited.png",
-            "rating": {
-                "averageRating": 4.8,
-                "totalRatings": 5,
-                "averageShareTransferDays": 2.8,
-                "averageCashDepositDays": 3.6
-            },
-            "thirtyDaysTurnover": 3116965355.61,
-            "latestTurnover": 103974179.4,
-            "todayStats": null
-        },
-        "94": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-94-kbl-securities-limited.jpeg",
-            "rating": {
-                "averageRating": 4.5,
-                "totalRatings": 4,
-                "averageShareTransferDays": 3.5,
-                "averageCashDepositDays": 3.5
-            },
-            "thirtyDaysTurnover": 3105043047.3,
-            "latestTurnover": 113302777.6,
-            "todayStats": null
-        },
-        "36": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-36-secured-securities-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 5,
-                "averageShareTransferDays": 3.2,
-                "averageCashDepositDays": 3.8
-            },
-            "thirtyDaysTurnover": 2980332476.03,
-            "latestTurnover": 110785512.4,
-            "todayStats": null
-        },
-        "22": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-22-siprabi-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.25,
-                "totalRatings": 4,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3.5
-            },
-            "thirtyDaysTurnover": 2892093313.57,
-            "latestTurnover": 106898585.30000001,
+            "thirtyDaysTurnover": 4546113083,
+            "latestTurnover": 105887881.8,
             "todayStats": null
         },
         "65": {
@@ -629,80 +474,151 @@
                 "averageShareTransferDays": 3.33,
                 "averageCashDepositDays": 3.33
             },
-            "thirtyDaysTurnover": 2868902512.09,
-            "latestTurnover": 118571091.2,
+            "thirtyDaysTurnover": 4397913755.15,
+            "latestTurnover": 58623203,
+            "todayStats": null
+        },
+        "56": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-56-sri-hari-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.07,
+                "totalRatings": 14,
+                "averageShareTransferDays": 3.29,
+                "averageCashDepositDays": 5.14
+            },
+            "thirtyDaysTurnover": 4387558722.26,
+            "latestTurnover": 86376141.3,
+            "todayStats": null
+        },
+        "64": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012459-broker-64-sun-securities-pvt-ltd.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 20,
+                "averageShareTransferDays": 1.95,
+                "averageCashDepositDays": 2.6
+            },
+            "thirtyDaysTurnover": 3919252057.98,
+            "latestTurnover": 165173346,
+            "todayStats": {
+                "totalAmount": 165173346,
+                "buyAmount": 87781124.9,
+                "buyQuantity": 204184,
+                "buyTransactions": 420,
+                "buyQuantityPercentage": 2.43,
+                "sellAmount": 77392221.1,
+                "sellQuantity": 146259,
+                "sellTransactions": 268,
+                "sellQuantityPercentage": 1.74,
+                "matchingAmount": 18128421.1,
+                "matchingQuantity": 31022,
+                "matchingTransactions": 10,
+                "averageBuyRate": 429.91,
+                "averageSellRate": 529.15,
+                "topStock": {
+                    "symbol": "HEI",
+                    "name": "Himalayan Everest Insurance Limited",
+                    "iconUrl": "sharehub/icons/2024/08/13/091126-heip.png",
+                    "totalAmount": 10511968.8,
+                    "buyAmount": 10511968.8,
+                    "sellAmount": 0
+                }
+            }
+        },
+        "52": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-52-sundhara-securities-limited.png",
+            "rating": {
+                "averageRating": 4.36,
+                "totalRatings": 14,
+                "averageShareTransferDays": 2.64,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 3765428651.25,
+            "latestTurnover": 75213430.9,
+            "todayStats": null
+        },
+        "16": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-16-primo-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.78,
+                "totalRatings": 9,
+                "averageShareTransferDays": 2.33,
+                "averageCashDepositDays": 2.89
+            },
+            "thirtyDaysTurnover": 3569171496.43,
+            "latestTurnover": 59151343.2,
+            "todayStats": null
+        },
+        "41": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-41-linch-stock-market-ltd.png",
+            "rating": {
+                "averageRating": 4.39,
+                "totalRatings": 18,
+                "averageShareTransferDays": 2.94,
+                "averageCashDepositDays": 2.83
+            },
+            "thirtyDaysTurnover": 3517655793.93,
+            "latestTurnover": 76661372.1,
+            "todayStats": null
+        },
+        "36": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-36-secured-securities-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3.2,
+                "averageCashDepositDays": 3.8
+            },
+            "thirtyDaysTurnover": 3485340734.59,
+            "latestTurnover": 62798585.699999996,
+            "todayStats": null
+        },
+        "28": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-28-shree-krishna-securities-ltd.png",
+            "rating": {
+                "averageRating": 4,
+                "totalRatings": 3,
+                "averageShareTransferDays": 6.67,
+                "averageCashDepositDays": 7
+            },
+            "thirtyDaysTurnover": 3450375810.38,
+            "latestTurnover": 52594165.27,
             "todayStats": null
         },
         "60": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-60-nagarik-stock-dealer.jpg",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 2820100859.1,
-            "latestTurnover": 67942315.3,
-            "todayStats": null
-        },
-        "1": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-1-kumari-securities-private-limited.png",
-            "rating": {
-                "averageRating": 4.33,
-                "totalRatings": 6,
-                "averageShareTransferDays": 1.67,
-                "averageCashDepositDays": 2.67
-            },
-            "thirtyDaysTurnover": 2733682501.92,
-            "latestTurnover": 79714813.5,
-            "todayStats": null
-        },
-        "47": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-47-neev-securities-pvt-ltd.png",
-            "rating": {
                 "averageRating": 3,
-                "totalRatings": 7,
-                "averageShareTransferDays": 4.14,
-                "averageCashDepositDays": 6.57
+                "totalRatings": 1,
+                "averageShareTransferDays": 2,
+                "averageCashDepositDays": 2
             },
-            "thirtyDaysTurnover": 2678462162.14,
-            "latestTurnover": 69444310.72,
+            "thirtyDaysTurnover": 3437019065,
+            "latestTurnover": 64926183.5,
             "todayStats": null
         },
-        "43": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-43-south-asian-bulls-pvt-ltd.png",
+        "25": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-25-sweta-securities-private-limited.png",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 6,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3.33
+                "averageRating": 4.8,
+                "totalRatings": 5,
+                "averageShareTransferDays": 2.8,
+                "averageCashDepositDays": 3.6
             },
-            "thirtyDaysTurnover": 2672940724.84,
-            "latestTurnover": 97064790.28,
+            "thirtyDaysTurnover": 3249748744.34,
+            "latestTurnover": 66570899.9,
             "todayStats": null
         },
-        "21": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-21-midas-stock-broking-company-pvt-ltd.png",
+        "94": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-94-kbl-securities-limited.jpeg",
             "rating": {
-                "averageRating": 2,
-                "totalRatings": 7,
-                "averageShareTransferDays": 3.71,
-                "averageCashDepositDays": 16.14
-            },
-            "thirtyDaysTurnover": 2603211854.88,
-            "latestTurnover": 69673132,
-            "todayStats": null
-        },
-        "59": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-59-deevyaa-securities-stock-house-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
+                "averageRating": 4.5,
                 "totalRatings": 4,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
+                "averageShareTransferDays": 3.5,
+                "averageCashDepositDays": 3.5
             },
-            "thirtyDaysTurnover": 2601846433.9,
-            "latestTurnover": 76626625,
+            "thirtyDaysTurnover": 3248078110.7,
+            "latestTurnover": 78056486.9,
             "todayStats": null
         },
         "29": {
@@ -713,44 +629,8 @@
                 "averageShareTransferDays": 2.71,
                 "averageCashDepositDays": 5.14
             },
-            "thirtyDaysTurnover": 2539373321.21,
-            "latestTurnover": 81676903.9,
-            "todayStats": null
-        },
-        "63": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012459-broker-63-himalayan-brokerage-company-limited.jpeg",
-            "rating": {
-                "averageRating": 3.67,
-                "totalRatings": 3,
-                "averageShareTransferDays": 6.33,
-                "averageCashDepositDays": 8
-            },
-            "thirtyDaysTurnover": 2372456847.28,
-            "latestTurnover": 83643127.2,
-            "todayStats": null
-        },
-        "13": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-13-thrive-brokerage-house-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4,
-                "totalRatings": 7,
-                "averageShareTransferDays": 6.43,
-                "averageCashDepositDays": 3.43
-            },
-            "thirtyDaysTurnover": 2366528604.24,
-            "latestTurnover": 89623272,
-            "todayStats": null
-        },
-        "8": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012449-broker-8-ashutosh-brokerage-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 2.75,
-                "totalRatings": 4,
-                "averageShareTransferDays": 6.5,
-                "averageCashDepositDays": 8
-            },
-            "thirtyDaysTurnover": 2355456633.92,
-            "latestTurnover": 128765315,
+            "thirtyDaysTurnover": 3196777159.81,
+            "latestTurnover": 52238727.2,
             "todayStats": null
         },
         "75": {
@@ -761,8 +641,32 @@
                 "averageShareTransferDays": 2.5,
                 "averageCashDepositDays": 3.67
             },
-            "thirtyDaysTurnover": 2315364420.98,
-            "latestTurnover": 46587396.6,
+            "thirtyDaysTurnover": 3169663350.4,
+            "latestTurnover": 79633681.80000001,
+            "todayStats": null
+        },
+        "26": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-26-asian-securities-private-ltd.png",
+            "rating": {
+                "averageRating": 4.67,
+                "totalRatings": 6,
+                "averageShareTransferDays": 3.33,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 3130913926.08,
+            "latestTurnover": 50385811,
+            "todayStats": null
+        },
+        "43": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012454-broker-43-south-asian-bulls-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 6,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3.33
+            },
+            "thirtyDaysTurnover": 2960235171.3,
+            "latestTurnover": 38948535.7,
             "todayStats": null
         },
         "66": {
@@ -773,32 +677,68 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 2098733035.8,
-            "latestTurnover": 106273552.2,
+            "thirtyDaysTurnover": 2946626875.4,
+            "latestTurnover": 67419985.3,
             "todayStats": null
         },
-        "51": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-51-oxford-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 2.5,
-                "totalRatings": 6,
-                "averageShareTransferDays": 2.83,
-                "averageCashDepositDays": 4.5
-            },
-            "thirtyDaysTurnover": 2055783073.68,
-            "latestTurnover": 75572341.4,
-            "todayStats": null
-        },
-        "7": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012449-broker-7-jf-securites-pvt-ltd.png",
+        "59": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-59-deevyaa-securities-stock-house-pvt-ltd.png",
             "rating": {
                 "averageRating": 5,
-                "totalRatings": 3,
-                "averageShareTransferDays": 2.67,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 2035513298.64,
-            "latestTurnover": 58682930.75,
+            "thirtyDaysTurnover": 2940548572.5,
+            "latestTurnover": 57628398.5,
+            "todayStats": null
+        },
+        "63": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012459-broker-63-himalayan-brokerage-company-limited.jpeg",
+            "rating": {
+                "averageRating": 3.67,
+                "totalRatings": 3,
+                "averageShareTransferDays": 6.33,
+                "averageCashDepositDays": 8
+            },
+            "thirtyDaysTurnover": 2917249686.09,
+            "latestTurnover": 45944433.3,
+            "todayStats": null
+        },
+        "22": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-22-siprabi-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.4,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3.6
+            },
+            "thirtyDaysTurnover": 2866113652.09,
+            "latestTurnover": 50543540.4,
+            "todayStats": null
+        },
+        "47": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-47-neev-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 7,
+                "averageShareTransferDays": 4.14,
+                "averageCashDepositDays": 6.57
+            },
+            "thirtyDaysTurnover": 2677378255.45,
+            "latestTurnover": 61653227.1,
+            "todayStats": null
+        },
+        "21": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-21-midas-stock-broking-company-pvt-ltd.png",
+            "rating": {
+                "averageRating": 1.89,
+                "totalRatings": 9,
+                "averageShareTransferDays": 3.44,
+                "averageCashDepositDays": 13.56
+            },
+            "thirtyDaysTurnover": 2610030951.5,
+            "latestTurnover": 44101201.2,
             "todayStats": null
         },
         "81": {
@@ -809,44 +749,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 2021485604.9,
-            "latestTurnover": 120895773.6,
-            "todayStats": null
-        },
-        "101": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-101-apple-securities-private-limited.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 2013377172.9,
-            "latestTurnover": 37181203.6,
-            "todayStats": null
-        },
-        "19": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-19-nepal-investment-securities-trading-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.4,
-                "totalRatings": 5,
-                "averageShareTransferDays": 2.8,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 1977184204.92,
-            "latestTurnover": 72899080.2,
-            "todayStats": null
-        },
-        "67": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012500-broker-67-property-wiard-limited.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 1918794130.63,
-            "latestTurnover": 150543868,
+            "thirtyDaysTurnover": 2540408361.98,
+            "latestTurnover": 30576424,
             "todayStats": null
         },
         "71": {
@@ -857,44 +761,68 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 1913258844.7,
-            "latestTurnover": 53272371.8,
+            "thirtyDaysTurnover": 2408930258.3,
+            "latestTurnover": 83273595.9,
             "todayStats": null
         },
-        "69": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-69-index-securities-limited.png",
+        "1": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-1-kumari-securities-private-limited.png",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
+                "averageRating": 4.33,
+                "totalRatings": 6,
+                "averageShareTransferDays": 1.67,
+                "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 1904328191.5,
-            "latestTurnover": 103681513.92,
+            "thirtyDaysTurnover": 2402253514.48,
+            "latestTurnover": 57445581.4,
             "todayStats": null
         },
-        "91": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-91-cbil-securities-limited.png",
+        "8": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012449-broker-8-ashutosh-brokerage-securities-pvt-ltd.png",
             "rating": {
-                "averageRating": 4.5,
-                "totalRatings": 2,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
+                "averageRating": 2.75,
+                "totalRatings": 4,
+                "averageShareTransferDays": 6.5,
+                "averageCashDepositDays": 8
             },
-            "thirtyDaysTurnover": 1799884216.18,
-            "latestTurnover": 42575029.8,
+            "thirtyDaysTurnover": 2241010957.5,
+            "latestTurnover": 62276990.2,
             "todayStats": null
         },
-        "80": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012504-broker-80-indira-securities-pvt-ltd.jpeg",
+        "7": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012449-broker-7-jf-securites-pvt-ltd.png",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
+                "averageRating": 4,
+                "totalRatings": 4,
+                "averageShareTransferDays": 2.75,
+                "averageCashDepositDays": 4.75
             },
-            "thirtyDaysTurnover": 1782926169.3,
-            "latestTurnover": 82781206.7,
+            "thirtyDaysTurnover": 2182266468.63,
+            "latestTurnover": 53997239.3,
+            "todayStats": null
+        },
+        "19": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-19-nepal-investment-securities-trading-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.4,
+                "totalRatings": 5,
+                "averageShareTransferDays": 2.8,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 2158465786.53,
+            "latestTurnover": 42941587.5,
+            "todayStats": null
+        },
+        "13": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-13-thrive-brokerage-house-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4,
+                "totalRatings": 7,
+                "averageShareTransferDays": 6.43,
+                "averageCashDepositDays": 3.43
+            },
+            "thirtyDaysTurnover": 2147296902.46,
+            "latestTurnover": 50181965.7,
             "todayStats": null
         },
         "40": {
@@ -905,32 +833,56 @@
                 "averageShareTransferDays": 5,
                 "averageCashDepositDays": 5.5
             },
-            "thirtyDaysTurnover": 1694941260.06,
-            "latestTurnover": 50754283.3,
+            "thirtyDaysTurnover": 2130395608.08,
+            "latestTurnover": 49352005.7,
             "todayStats": null
         },
-        "53": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-53-investment-management-nepal-pvt-ltd.png",
+        "101": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-101-apple-securities-private-limited.png",
             "rating": {
-                "averageRating": 4.75,
-                "totalRatings": 4,
-                "averageShareTransferDays": 2.25,
-                "averageCashDepositDays": 3.5
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1691104972.36,
-            "latestTurnover": 46664622.5,
+            "thirtyDaysTurnover": 2120823354.77,
+            "latestTurnover": 55548747.4,
             "todayStats": null
         },
-        "3": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012510-broker-3-arun-securities-pvt-ltd.png",
+        "51": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-51-oxford-securities-pvt-ltd.png",
             "rating": {
-                "averageRating": 4.75,
-                "totalRatings": 4,
-                "averageShareTransferDays": 1.75,
-                "averageCashDepositDays": 2
+                "averageRating": 2.29,
+                "totalRatings": 7,
+                "averageShareTransferDays": 2.71,
+                "averageCashDepositDays": 4.86
             },
-            "thirtyDaysTurnover": 1689847975.65,
-            "latestTurnover": 33556145.4,
+            "thirtyDaysTurnover": 2050143939.22,
+            "latestTurnover": 47715644.8,
+            "todayStats": null
+        },
+        "69": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-69-index-securities-limited.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1911552293.11,
+            "latestTurnover": 55109512.8,
+            "todayStats": null
+        },
+        "80": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012504-broker-80-indira-securities-pvt-ltd.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1910131694.3,
+            "latestTurnover": 32487928.5,
             "todayStats": null
         },
         "96": {
@@ -941,32 +893,44 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 2
             },
-            "thirtyDaysTurnover": 1671209893.6,
-            "latestTurnover": 47854108.4,
+            "thirtyDaysTurnover": 1904137701.5,
+            "latestTurnover": 26042274.2,
             "todayStats": null
         },
-        "92": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-92-roadshow-securities-limited.jpeg",
+        "67": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012500-broker-67-property-wiard-limited.jpeg",
             "rating": {
                 "averageRating": 5,
                 "totalRatings": 0,
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1583081627.3,
-            "latestTurnover": 54822857.1,
+            "thirtyDaysTurnover": 1814777170.72,
+            "latestTurnover": 22498436.700000003,
             "todayStats": null
         },
-        "70": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-70-infinity-securities-limited.png",
+        "53": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-53-investment-management-nepal-pvt-ltd.png",
             "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
+                "averageRating": 4.8,
+                "totalRatings": 5,
+                "averageShareTransferDays": 4.2,
+                "averageCashDepositDays": 5.2
             },
-            "thirtyDaysTurnover": 1566396581.6,
-            "latestTurnover": 39898045.2,
+            "thirtyDaysTurnover": 1779374052.1,
+            "latestTurnover": 47129244.3,
+            "todayStats": null
+        },
+        "3": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012510-broker-3-arun-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.75,
+                "totalRatings": 4,
+                "averageShareTransferDays": 1.75,
+                "averageCashDepositDays": 2
+            },
+            "thirtyDaysTurnover": 1732101635.79,
+            "latestTurnover": 35883895.53,
             "todayStats": null
         },
         "84": {
@@ -977,20 +941,8 @@
                 "averageShareTransferDays": 11,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 1468183011.9,
-            "latestTurnover": 51692957.7,
-            "todayStats": null
-        },
-        "5": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012448-broker-5-market-securities-exchange-pvt-ltd.png",
-            "rating": {
-                "averageRating": 3,
-                "totalRatings": 1,
-                "averageShareTransferDays": 4,
-                "averageCashDepositDays": 5
-            },
-            "thirtyDaysTurnover": 1418670335.24,
-            "latestTurnover": 64487003.800000004,
+            "thirtyDaysTurnover": 1693036545.7,
+            "latestTurnover": 30884992.5,
             "todayStats": null
         },
         "85": {
@@ -1001,44 +953,20 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 2
             },
-            "thirtyDaysTurnover": 1403813672.4,
-            "latestTurnover": 94876787.5,
+            "thirtyDaysTurnover": 1596545727.2,
+            "latestTurnover": 18346316.1,
             "todayStats": null
         },
-        "100": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-100-sunrise-securities-limited.jpg",
+        "92": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-92-roadshow-securities-limited.jpeg",
             "rating": {
                 "averageRating": 5,
                 "totalRatings": 0,
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1378724334.7,
-            "latestTurnover": 40020419.6,
-            "todayStats": null
-        },
-        "11": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-11-malla-malla-stock-broking-company-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.08,
-                "totalRatings": 12,
-                "averageShareTransferDays": 2.58,
-                "averageCashDepositDays": 3.42
-            },
-            "thirtyDaysTurnover": 1362215918.3,
-            "latestTurnover": 46590572.7,
-            "todayStats": null
-        },
-        "88": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-88-blue-chip-securities-ltd.jpg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 1279508270.4,
-            "latestTurnover": 20095450,
+            "thirtyDaysTurnover": 1500566962.4,
+            "latestTurnover": 39296617.2,
             "todayStats": null
         },
         "82": {
@@ -1049,56 +977,20 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 1262230596.6,
-            "latestTurnover": 81359980.9,
+            "thirtyDaysTurnover": 1460930754.7,
+            "latestTurnover": 52867109.7,
             "todayStats": null
         },
-        "95": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-95-magnet-securities-and-investment-company-private-limited.jpeg",
+        "88": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-88-blue-chip-securities-ltd.jpg",
             "rating": {
                 "averageRating": 5,
                 "totalRatings": 0,
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1216038466.5,
-            "latestTurnover": 42389891.2,
-            "todayStats": null
-        },
-        "46": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-46-kalika-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 1,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 5
-            },
-            "thirtyDaysTurnover": 1188591746.72,
-            "latestTurnover": 48243303.65,
-            "todayStats": null
-        },
-        "54": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-54-sewa-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.33,
-                "totalRatings": 9,
-                "averageShareTransferDays": 29.89,
-                "averageCashDepositDays": 22224.78
-            },
-            "thirtyDaysTurnover": 1143005525.64,
-            "latestTurnover": 41614010.9,
-            "todayStats": null
-        },
-        "99": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-99-prabhu-stock-market-limited.png",
-            "rating": {
-                "averageRating": 3,
-                "totalRatings": 2,
-                "averageShareTransferDays": 3.5,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 1109943267.58,
-            "latestTurnover": 48899155.1,
+            "thirtyDaysTurnover": 1454726303.8,
+            "latestTurnover": 46477103.3,
             "todayStats": null
         },
         "83": {
@@ -1109,20 +1001,92 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1030952167.6,
-            "latestTurnover": 51110252.4,
+            "thirtyDaysTurnover": 1448924123.2,
+            "latestTurnover": 32567696.5,
             "todayStats": null
         },
-        "86": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012505-broker-86-stoxkarts-securities-limited.png",
+        "95": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-95-magnet-securities-and-investment-company-private-limited.jpeg",
             "rating": {
-                "averageRating": 3.5,
-                "totalRatings": 2,
-                "averageShareTransferDays": 9,
-                "averageCashDepositDays": 9
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1017566693.8,
-            "latestTurnover": 16345596.9,
+            "thirtyDaysTurnover": 1446670632.03,
+            "latestTurnover": 25477354.8,
+            "todayStats": null
+        },
+        "54": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-54-sewa-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.33,
+                "totalRatings": 9,
+                "averageShareTransferDays": 29.89,
+                "averageCashDepositDays": 22224.78
+            },
+            "thirtyDaysTurnover": 1362055615.28,
+            "latestTurnover": 30057594.7,
+            "todayStats": null
+        },
+        "11": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-11-malla-malla-stock-broking-company-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.08,
+                "totalRatings": 12,
+                "averageShareTransferDays": 2.58,
+                "averageCashDepositDays": 3.42
+            },
+            "thirtyDaysTurnover": 1340891466.31,
+            "latestTurnover": 32136560.099999998,
+            "todayStats": null
+        },
+        "70": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-70-infinity-securities-limited.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1336653163.36,
+            "latestTurnover": 28847640.5,
+            "todayStats": null
+        },
+        "91": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-91-cbil-securities-limited.png",
+            "rating": {
+                "averageRating": 4.5,
+                "totalRatings": 2,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1331486919.75,
+            "latestTurnover": 29047506.7,
+            "todayStats": null
+        },
+        "100": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-100-sunrise-securities-limited.jpg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1301816762.88,
+            "latestTurnover": 39581077.480000004,
+            "todayStats": null
+        },
+        "46": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-46-kalika-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 2,
+                "averageShareTransferDays": 5,
+                "averageCashDepositDays": 7.5
+            },
+            "thirtyDaysTurnover": 1268394328,
+            "latestTurnover": 23393189,
             "todayStats": null
         },
         "20": {
@@ -1133,20 +1097,44 @@
                 "averageShareTransferDays": 5.8,
                 "averageCashDepositDays": 16.2
             },
-            "thirtyDaysTurnover": 981223251.84,
-            "latestTurnover": 28230803.4,
+            "thirtyDaysTurnover": 1231014341.71,
+            "latestTurnover": 28000685.4,
             "todayStats": null
         },
-        "97": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-97-rbb-securities-company-ltd.png",
+        "86": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012505-broker-86-stoxkarts-securities-limited.png",
             "rating": {
-                "averageRating": 2,
+                "averageRating": 3.5,
                 "totalRatings": 2,
-                "averageShareTransferDays": 1.5,
-                "averageCashDepositDays": 3
+                "averageShareTransferDays": 9,
+                "averageCashDepositDays": 9
             },
-            "thirtyDaysTurnover": 940552444.15,
-            "latestTurnover": 60688264.3,
+            "thirtyDaysTurnover": 1230078981.4,
+            "latestTurnover": 27751902.1,
+            "todayStats": null
+        },
+        "5": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012448-broker-5-market-securities-exchange-pvt-ltd.png",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 1,
+                "averageShareTransferDays": 4,
+                "averageCashDepositDays": 5
+            },
+            "thirtyDaysTurnover": 1173801592.89,
+            "latestTurnover": 21453458.4,
+            "todayStats": null
+        },
+        "99": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-99-prabhu-stock-market-limited.png",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 2,
+                "averageShareTransferDays": 3.5,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 1095913191,
+            "latestTurnover": 9929460.7,
             "todayStats": null
         },
         "72": {
@@ -1157,8 +1145,8 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 8.67
             },
-            "thirtyDaysTurnover": 874656119,
-            "latestTurnover": 32303372.3,
+            "thirtyDaysTurnover": 1094914960.68,
+            "latestTurnover": 22518653,
             "todayStats": null
         },
         "10": {
@@ -1169,44 +1157,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 853559964.61,
-            "latestTurnover": 21002849.5,
-            "todayStats": null
-        },
-        "68": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-68-elite-stock-house-limited.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 1,
-                "averageShareTransferDays": 2,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 832374404.9,
-            "latestTurnover": 29632998.400000002,
-            "todayStats": null
-        },
-        "18": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-18-sagarmatha-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 3,
-                "averageShareTransferDays": 334.67,
-                "averageCashDepositDays": 233334.33
-            },
-            "thirtyDaysTurnover": 827526999.1,
-            "latestTurnover": 19746895.2,
-            "todayStats": null
-        },
-        "37": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-37-swarna-laxmi-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 1,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 781234973.83,
-            "latestTurnover": 24655498.7,
+            "thirtyDaysTurnover": 1060174268.52,
+            "latestTurnover": 19143976.2,
             "todayStats": null
         },
         "89": {
@@ -1217,8 +1169,44 @@
                 "averageShareTransferDays": 2.22,
                 "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 692710763.53,
-            "latestTurnover": 25705259.299999997,
+            "thirtyDaysTurnover": 882059737.9,
+            "latestTurnover": 12660418.2,
+            "todayStats": null
+        },
+        "68": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-68-elite-stock-house-limited.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 1,
+                "averageShareTransferDays": 2,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 874288009.31,
+            "latestTurnover": 17748659.9,
+            "todayStats": null
+        },
+        "37": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-37-swarna-laxmi-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 1,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 847033200.44,
+            "latestTurnover": 20800507,
+            "todayStats": null
+        },
+        "18": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012451-broker-18-sagarmatha-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 3,
+                "averageShareTransferDays": 334.67,
+                "averageCashDepositDays": 233334.33
+            },
+            "thirtyDaysTurnover": 844597639.15,
+            "latestTurnover": 27255221.400000002,
             "todayStats": null
         },
         "76": {
@@ -1229,44 +1217,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 590894376.6,
-            "latestTurnover": 22859985,
+            "thirtyDaysTurnover": 630542956.9,
+            "latestTurnover": 43028344.3,
             "todayStats": null
         },
-        "61": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012458-broker-61-bhole-ganesh-securities-ltd.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 1,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 548860427.75,
-            "latestTurnover": 26330473.1,
-            "todayStats": null
-        },
-        "98": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-98-trademow-securities-private-limited.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 523755009.9,
-            "latestTurnover": 40731360.3,
-            "todayStats": null
-        },
-        "90": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-90-sajilo-broker-limited.jpeg",
+        "97": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-97-rbb-securities-company-ltd.png",
             "rating": {
                 "averageRating": 3,
-                "totalRatings": 2,
-                "averageShareTransferDays": 2.5,
-                "averageCashDepositDays": 13
+                "totalRatings": 3,
+                "averageShareTransferDays": 1.67,
+                "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 475101122.7,
-            "latestTurnover": 17644451.1,
+            "thirtyDaysTurnover": 584910813.1,
+            "latestTurnover": 25095057.4,
             "todayStats": null
         },
         "87": {
@@ -1277,8 +1241,44 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 2.5
             },
-            "thirtyDaysTurnover": 281546310.1,
-            "latestTurnover": 7422108.4,
+            "thirtyDaysTurnover": 523685323.1,
+            "latestTurnover": 8430755.5,
+            "todayStats": null
+        },
+        "61": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012458-broker-61-bhole-ganesh-securities-ltd.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 1,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 519312575.3,
+            "latestTurnover": 7051629.5,
+            "todayStats": null
+        },
+        "90": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-90-sajilo-broker-limited.jpeg",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 2,
+                "averageShareTransferDays": 2.5,
+                "averageCashDepositDays": 13
+            },
+            "thirtyDaysTurnover": 514925843.1,
+            "latestTurnover": 18097472.3,
+            "todayStats": null
+        },
+        "98": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012509-broker-98-trademow-securities-private-limited.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 386504833.4,
+            "latestTurnover": 2700967.7,
             "todayStats": null
         },
         "78": {
@@ -1289,20 +1289,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 242390754,
-            "latestTurnover": 8843260.3,
-            "todayStats": null
-        },
-        "93": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-93-beni-securities-pvtltd.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 52614469.7,
-            "latestTurnover": 2236644.1,
+            "thirtyDaysTurnover": 174355427.4,
+            "latestTurnover": 4676487.2,
             "todayStats": null
         },
         "79": {
@@ -1313,8 +1301,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 44127408.5,
-            "latestTurnover": 761158.4,
+            "thirtyDaysTurnover": 43934170,
+            "latestTurnover": 541278.2,
+            "todayStats": null
+        },
+        "93": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012508-broker-93-beni-securities-pvtltd.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 35094499.7,
+            "latestTurnover": 1178527.4,
             "todayStats": null
         },
         "73": {
@@ -1325,8 +1325,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 901643.5,
-            "latestTurnover": 21100,
+            "thirtyDaysTurnover": 4323225,
+            "latestTurnover": 0,
             "todayStats": null
         },
         "55": {

@@ -149,7 +149,7 @@
                 const date = shard.dates[row[0]];
                 if (!date || date < cutoff || date > latest) continue;
                 const close = Number(row[1]);
-                if (!Number.isFinite(close)) continue;
+                if (!Number.isFinite(close) || close <= 0) continue;
                 rows.push({
                     x: date, close,
                     open: numAt(row, 2), high: numAt(row, 3), low: numAt(row, 4),
@@ -640,16 +640,16 @@
             const manifest = await ensureManifest('indices');
             const latestMonth = manifest.latestDate.slice(0, 7);
             const shard = await loadShard('indices', latestMonth);
-            const dates = shard.dates || [];
-            const lastIdx = dates.length - 1;
-            const prevIdx = lastIdx - 1;
             const items = [];
             for (const meta of INDICES) {
                 const series = (shard.series || {})[meta.code];
                 if (!Array.isArray(series)) continue;
-                const lastRow = series.find((r) => r[0] === lastIdx);
-                if (!lastRow) continue;
-                const prevRow = series.find((r) => r[0] === prevIdx);
+                // Latest row with a real close: NEPSE can report 0 until the
+                // day's result is final, and the row is skipped after that.
+                const valid = series.filter((r) => Array.isArray(r) && Number(r[1]) > 0);
+                if (valid.length === 0) continue;
+                const lastRow = valid[valid.length - 1];
+                const prevRow = valid.length > 1 ? valid[valid.length - 2] : null;
                 const last = Number(lastRow[1]);
                 const prev = prevRow ? Number(prevRow[1]) : NaN;
                 const chg = Number.isFinite(prev) ? last - prev : NaN;

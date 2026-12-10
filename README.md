@@ -27,6 +27,16 @@
 - **Data Hub:** Broker directory (membership/district/province/TMS), market history, LTP monthly shards, OMF NAVs
 - **API:** Static JSON endpoints + OpenAPI spec
 
+## Popular apps that use our data
+
+YONEPSE data is used by these popular apps:
+
+| App | What it uses YONEPSE for |
+|-----|--------------------------|
+| <a href="https://github.com/Shubhamnpk/meroshare-console"><img src="assets/img/apps/yomeroshare.png" width="48" alt="YoMeroShare logo"></a> **[YoMeroShare](https://github.com/Shubhamnpk/meroshare-console)** | Market prices, top gainers/losers, indices, LTP history and dividend data |
+| <a href="https://github.com/Shubhamnpk/mywallet"><img src="assets/img/apps/mywallet.png" width="48" alt="MyWallet logo"></a> **[MyWallet](https://github.com/Shubhamnpk/mywallet)** | Live prices, LTP shards, indices, IPOs, dividends, brokers and market notices |
+| <a href="https://github.com/Shubhamnpk/drishti"><img src="assets/img/apps/drishti.png" width="48" alt="Drishti logo"></a> **[Drishti](https://github.com/Shubhamnpk/drishti)** | NEPSE quotes, broker directory, company financial filings and the IPO calendar |
+
 ## Tech Stack
 
 - Frontend: HTML5, Vanilla CSS (glassmorphism), Vanilla JS, Inter/Outfit, Font Awesome 6.4
@@ -133,6 +143,6 @@ See `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT   `LICENSE`.
 
 <p align="center"><sub>Built for the Nepali investment community</sub></p>
