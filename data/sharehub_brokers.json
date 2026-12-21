@@ -1,10 +1,10 @@
 {
-    "scrapedAt": "2026-12-21T04:24:11.452479",
+    "scrapedAt": "2026-12-21T11:17:59.491214",
     "marketSummaryToday": {
-        "date": "2026-12-18",
-        "totalAmount": 2854977503.37,
-        "totalQuantity": 7234226,
-        "totalTransactions": 29992
+        "date": "2026-12-21",
+        "totalAmount": 3143585486.05,
+        "totalQuantity": 8152512,
+        "totalTransactions": 34727
     },
     "enrichment": {
         "58": {
@@ -15,65 +15,30 @@
                 "averageShareTransferDays": 3.46,
                 "averageCashDepositDays": 4.77
             },
-            "thirtyDaysTurnover": 20643714092.53,
-            "latestTurnover": 442645936.6,
+            "thirtyDaysTurnover": 19822233117.82,
+            "latestTurnover": 517438567.53,
             "todayStats": {
-                "totalAmount": 442645936.6,
-                "buyAmount": 241518396.2,
-                "buyQuantity": 623235,
-                "buyTransactions": 2920,
-                "buyQuantityPercentage": 8.62,
-                "sellAmount": 201127540.4,
-                "sellQuantity": 509476,
-                "sellTransactions": 3264,
-                "sellQuantityPercentage": 7.04,
-                "matchingAmount": 21740119.4,
-                "matchingQuantity": 51830,
-                "matchingTransactions": 372,
-                "averageBuyRate": 387.52,
-                "averageSellRate": 394.77,
+                "totalAmount": 517438567.53,
+                "buyAmount": 268347678.37,
+                "buyQuantity": 716150,
+                "buyTransactions": 3612,
+                "buyQuantityPercentage": 8.78,
+                "sellAmount": 249090889.16,
+                "sellQuantity": 670317,
+                "sellTransactions": 3726,
+                "sellQuantityPercentage": 8.22,
+                "matchingAmount": 59190317.3,
+                "matchingQuantity": 182908,
+                "matchingTransactions": 422,
+                "averageBuyRate": 374.71,
+                "averageSellRate": 371.6,
                 "topStock": {
-                    "symbol": "HATHY",
-                    "name": "Hathway Investment Nepal Limited",
-                    "iconUrl": "sharehub/icons/2024/09/09/101559-hathway.png",
-                    "totalAmount": 66191246.6,
-                    "buyAmount": 64498081,
-                    "sellAmount": 1693165.6
-                }
-            }
-        },
-        "34": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-34-vision-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 2.05,
-                "totalRatings": 41,
-                "averageShareTransferDays": 4.2,
-                "averageCashDepositDays": 10.73
-            },
-            "thirtyDaysTurnover": 9398693585.28,
-            "latestTurnover": 197220204.98000002,
-            "todayStats": {
-                "totalAmount": 197220204.98000002,
-                "buyAmount": 111984869.42,
-                "buyQuantity": 365561,
-                "buyTransactions": 1120,
-                "buyQuantityPercentage": 5.05,
-                "sellAmount": 85235335.56,
-                "sellQuantity": 245712,
-                "sellTransactions": 1135,
-                "sellQuantityPercentage": 3.4,
-                "matchingAmount": 5852845.95,
-                "matchingQuantity": 12537,
-                "matchingTransactions": 52,
-                "averageBuyRate": 306.34,
-                "averageSellRate": 346.89,
-                "topStock": {
-                    "symbol": "SGHC",
-                    "name": "Swet-Ganga Hydropower & Construction Limited ",
-                    "iconUrl": "sharehub/images/2024/08/08/125226-shpc.png",
-                    "totalAmount": 14457988.3,
-                    "buyAmount": 14411338.3,
-                    "sellAmount": 46650
+                    "symbol": "GHL",
+                    "name": "Ghalemdi Hydro Limited",
+                    "iconUrl": "sharehub/images/2024/12/02/053622-ghalemdi-hydropower-limited-logo.png",
+                    "totalAmount": 138917845.5,
+                    "buyAmount": 75152353.4,
+                    "sellAmount": 63765492.1
                 }
             }
         },
@@ -85,30 +50,65 @@
                 "averageShareTransferDays": 2.36,
                 "averageCashDepositDays": 3.43
             },
-            "thirtyDaysTurnover": 9274708600.57,
-            "latestTurnover": 372273481.59999996,
+            "thirtyDaysTurnover": 9026886328.67,
+            "latestTurnover": 245525265.9,
             "todayStats": {
-                "totalAmount": 372273481.59999996,
-                "buyAmount": 93122316.2,
-                "buyQuantity": 228515,
-                "buyTransactions": 1228,
-                "buyQuantityPercentage": 3.16,
-                "sellAmount": 279151165.4,
-                "sellQuantity": 687223,
-                "sellTransactions": 1453,
-                "sellQuantityPercentage": 9.5,
-                "matchingAmount": 7774945.4,
-                "matchingQuantity": 19030,
-                "matchingTransactions": 68,
-                "averageBuyRate": 407.51,
-                "averageSellRate": 406.2,
+                "totalAmount": 245525265.9,
+                "buyAmount": 90486131.6,
+                "buyQuantity": 225499,
+                "buyTransactions": 1673,
+                "buyQuantityPercentage": 2.77,
+                "sellAmount": 155039134.3,
+                "sellQuantity": 438500,
+                "sellTransactions": 1917,
+                "sellQuantityPercentage": 5.38,
+                "matchingAmount": 4908180.8,
+                "matchingQuantity": 10848,
+                "matchingTransactions": 98,
+                "averageBuyRate": 401.27,
+                "averageSellRate": 353.57,
                 "topStock": {
-                    "symbol": "NABIL",
-                    "name": "Nabil Bank Limited",
-                    "iconUrl": "sharehub/icons/2024/08/22/120236-nabil.png",
-                    "totalAmount": 9147235.2,
-                    "buyAmount": 6966432.1,
-                    "sellAmount": 2180803.1
+                    "symbol": "NRN",
+                    "name": "NRN Infrastructure and Development Limited",
+                    "iconUrl": "sharehub/images/2025/11/12/080907-nrn-hydropower-logo.png",
+                    "totalAmount": 3333732.5,
+                    "buyAmount": 3144312.5,
+                    "sellAmount": 189420
+                }
+            }
+        },
+        "34": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-34-vision-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 2.05,
+                "totalRatings": 41,
+                "averageShareTransferDays": 4.2,
+                "averageCashDepositDays": 10.73
+            },
+            "thirtyDaysTurnover": 8976037992.28,
+            "latestTurnover": 264698417.3,
+            "todayStats": {
+                "totalAmount": 264698417.3,
+                "buyAmount": 132802326.3,
+                "buyQuantity": 427009,
+                "buyTransactions": 1353,
+                "buyQuantityPercentage": 5.24,
+                "sellAmount": 131896091,
+                "sellQuantity": 521755,
+                "sellTransactions": 1756,
+                "sellQuantityPercentage": 6.4,
+                "matchingAmount": 4562219.1,
+                "matchingQuantity": 12611,
+                "matchingTransactions": 72,
+                "averageBuyRate": 311.01,
+                "averageSellRate": 252.79,
+                "topStock": {
+                    "symbol": "SBLD2091",
+                    "name": "7.25% SBL Debenture 2091 (SBLD2091)",
+                    "iconUrl": "sharehub/images/2025/01/08/070230-siddharth-bank-logo.png",
+                    "totalAmount": 16905349,
+                    "buyAmount": 16905349,
+                    "sellAmount": 0
                 }
             }
         },
@@ -120,30 +120,65 @@
                 "averageShareTransferDays": 3.03,
                 "averageCashDepositDays": 4.73
             },
-            "thirtyDaysTurnover": 8482983855.21,
-            "latestTurnover": 224007928.19,
+            "thirtyDaysTurnover": 8166322106.41,
+            "latestTurnover": 183517404.7,
             "todayStats": {
-                "totalAmount": 224007928.19,
-                "buyAmount": 121546351.49,
-                "buyQuantity": 318515,
-                "buyTransactions": 1278,
-                "buyQuantityPercentage": 4.4,
-                "sellAmount": 102461576.7,
-                "sellQuantity": 264378,
-                "sellTransactions": 1326,
-                "sellQuantityPercentage": 3.65,
-                "matchingAmount": 4090050.6,
-                "matchingQuantity": 8559,
-                "matchingTransactions": 60,
-                "averageBuyRate": 381.6,
-                "averageSellRate": 387.56,
+                "totalAmount": 183517404.7,
+                "buyAmount": 87643001.2,
+                "buyQuantity": 235756,
+                "buyTransactions": 1380,
+                "buyQuantityPercentage": 2.89,
+                "sellAmount": 95874403.5,
+                "sellQuantity": 259964,
+                "sellTransactions": 1417,
+                "sellQuantityPercentage": 3.19,
+                "matchingAmount": 1501328.8,
+                "matchingQuantity": 4589,
+                "matchingTransactions": 38,
+                "averageBuyRate": 371.75,
+                "averageSellRate": 368.8,
                 "topStock": {
-                    "symbol": "HATHY",
-                    "name": "Hathway Investment Nepal Limited",
-                    "iconUrl": "sharehub/icons/2024/09/09/101559-hathway.png",
-                    "totalAmount": 39789760.2,
-                    "buyAmount": 39105980.2,
-                    "sellAmount": 683780
+                    "symbol": "HURJA",
+                    "name": "Himalaya Urja Bikas Company Limited",
+                    "iconUrl": "sharehub/images/2024/08/28/064837-hurja-logo.png",
+                    "totalAmount": 3912930.2,
+                    "buyAmount": 3818280.2,
+                    "sellAmount": 94650
+                }
+            }
+        },
+        "17": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-17-abc-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.7,
+                "totalRatings": 10,
+                "averageShareTransferDays": 5.6,
+                "averageCashDepositDays": 5.6
+            },
+            "thirtyDaysTurnover": 7708625304.71,
+            "latestTurnover": 155946329,
+            "todayStats": {
+                "totalAmount": 155946329,
+                "buyAmount": 55256833.4,
+                "buyQuantity": 160975,
+                "buyTransactions": 666,
+                "buyQuantityPercentage": 1.97,
+                "sellAmount": 100689495.6,
+                "sellQuantity": 295994,
+                "sellTransactions": 1036,
+                "sellQuantityPercentage": 3.63,
+                "matchingAmount": 1290649,
+                "matchingQuantity": 3934,
+                "matchingTransactions": 17,
+                "averageBuyRate": 343.26,
+                "averageSellRate": 340.17,
+                "topStock": {
+                    "symbol": "GBIME",
+                    "name": "Global IME Bank Limited",
+                    "iconUrl": "sharehub/icons/2024/08/07/020459-gbime-logo.png",
+                    "totalAmount": 12058311.9,
+                    "buyAmount": 10555446.9,
+                    "sellAmount": 1502865
                 }
             }
         },
@@ -155,44 +190,9 @@
                 "averageShareTransferDays": 3.5,
                 "averageCashDepositDays": 4.17
             },
-            "thirtyDaysTurnover": 8122638105.85,
-            "latestTurnover": 91695802.7,
+            "thirtyDaysTurnover": 7655375676.6,
+            "latestTurnover": 104153433.6,
             "todayStats": null
-        },
-        "17": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012450-broker-17-abc-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.7,
-                "totalRatings": 10,
-                "averageShareTransferDays": 5.6,
-                "averageCashDepositDays": 5.6
-            },
-            "thirtyDaysTurnover": 7891661380.21,
-            "latestTurnover": 148846045.64,
-            "todayStats": {
-                "totalAmount": 148846045.64,
-                "buyAmount": 78761632.9,
-                "buyQuantity": 210336,
-                "buyTransactions": 708,
-                "buyQuantityPercentage": 2.91,
-                "sellAmount": 70084412.74,
-                "sellQuantity": 147400,
-                "sellTransactions": 642,
-                "sellQuantityPercentage": 2.04,
-                "matchingAmount": 913475,
-                "matchingQuantity": 2380,
-                "matchingTransactions": 14,
-                "averageBuyRate": 374.46,
-                "averageSellRate": 475.47,
-                "topStock": {
-                    "symbol": "GBIME",
-                    "name": "Global IME Bank Limited",
-                    "iconUrl": "sharehub/icons/2024/08/07/020459-gbime-logo.png",
-                    "totalAmount": 15492877.3,
-                    "buyAmount": 15455039.3,
-                    "sellAmount": 37838
-                }
-            }
         },
         "49": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-49-online-securities-pvt-ltd.png",
@@ -202,30 +202,30 @@
                 "averageShareTransferDays": 3.63,
                 "averageCashDepositDays": 4.41
             },
-            "thirtyDaysTurnover": 7828176434.82,
-            "latestTurnover": 162746093.20999998,
+            "thirtyDaysTurnover": 7632884898.08,
+            "latestTurnover": 151367064.16,
             "todayStats": {
-                "totalAmount": 162746093.20999998,
-                "buyAmount": 79110073.1,
-                "buyQuantity": 224162,
-                "buyTransactions": 963,
-                "buyQuantityPercentage": 3.1,
-                "sellAmount": 83636020.11,
-                "sellQuantity": 214600,
-                "sellTransactions": 1145,
-                "sellQuantityPercentage": 2.97,
-                "matchingAmount": 1457983.5,
-                "matchingQuantity": 3131,
-                "matchingTransactions": 34,
-                "averageBuyRate": 352.91,
-                "averageSellRate": 389.73,
+                "totalAmount": 151367064.16,
+                "buyAmount": 66318172.46,
+                "buyQuantity": 195325,
+                "buyTransactions": 1042,
+                "buyQuantityPercentage": 2.4,
+                "sellAmount": 85048891.7,
+                "sellQuantity": 214215,
+                "sellTransactions": 1286,
+                "sellQuantityPercentage": 2.63,
+                "matchingAmount": 1812684,
+                "matchingQuantity": 5387,
+                "matchingTransactions": 31,
+                "averageBuyRate": 339.53,
+                "averageSellRate": 397.03,
                 "topStock": {
-                    "symbol": "KBL",
-                    "name": "Kumari Bank Limited",
-                    "iconUrl": "sharehub/icons/2024/08/18/074600-kbl-logo.png",
-                    "totalAmount": 13122228.2,
-                    "buyAmount": 12351845.2,
-                    "sellAmount": 770383
+                    "symbol": "PHCL",
+                    "name": "Peoples Hydropower Company Limited",
+                    "iconUrl": "sharehub/icons/2024/01/12/090041-phcl.png",
+                    "totalAmount": 4274155.1,
+                    "buyAmount": 3422894.8,
+                    "sellAmount": 851260.3
                 }
             }
         },
@@ -237,32 +237,9 @@
                 "averageShareTransferDays": 4.08,
                 "averageCashDepositDays": 4.58
             },
-            "thirtyDaysTurnover": 7098193462.61,
-            "latestTurnover": 163674086.9,
-            "todayStats": {
-                "totalAmount": 163674086.9,
-                "buyAmount": 95009700.2,
-                "buyQuantity": 221785,
-                "buyTransactions": 1035,
-                "buyQuantityPercentage": 3.07,
-                "sellAmount": 68664386.7,
-                "sellQuantity": 179040,
-                "sellTransactions": 756,
-                "sellQuantityPercentage": 2.47,
-                "matchingAmount": 2289291,
-                "matchingQuantity": 6902,
-                "matchingTransactions": 22,
-                "averageBuyRate": 428.39,
-                "averageSellRate": 383.51,
-                "topStock": {
-                    "symbol": "SAHAS",
-                    "name": "Sahas Urja Limited",
-                    "iconUrl": "sharehub/images/2024/09/18/010331-sahas-logo.png",
-                    "totalAmount": 14747028.2,
-                    "buyAmount": 14595528.2,
-                    "sellAmount": 151500
-                }
-            }
+            "thirtyDaysTurnover": 6933898581.21,
+            "latestTurnover": 127949507.30000001,
+            "todayStats": null
         },
         "33": {
             "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-33-dakshinkali-investment-securities-pvt-ltd.png",
@@ -272,8 +249,8 @@
                 "averageShareTransferDays": 2.2,
                 "averageCashDepositDays": 10002.4
             },
-            "thirtyDaysTurnover": 6914235105.93,
-            "latestTurnover": 117530946.30000001,
+            "thirtyDaysTurnover": 6638978014.43,
+            "latestTurnover": 123717068.5,
             "todayStats": null
         },
         "14": {
@@ -284,30 +261,30 @@
                 "averageShareTransferDays": 4.9,
                 "averageCashDepositDays": 4.9
             },
-            "thirtyDaysTurnover": 6671581774.65,
-            "latestTurnover": 163025975,
+            "thirtyDaysTurnover": 6430927483.45,
+            "latestTurnover": 233647183.3,
             "todayStats": {
-                "totalAmount": 163025975,
-                "buyAmount": 93338369.6,
-                "buyQuantity": 255517,
-                "buyTransactions": 778,
-                "buyQuantityPercentage": 3.53,
-                "sellAmount": 69687605.4,
-                "sellQuantity": 192184,
-                "sellTransactions": 597,
-                "sellQuantityPercentage": 2.66,
-                "matchingAmount": 8542198.5,
-                "matchingQuantity": 29360,
-                "matchingTransactions": 17,
-                "averageBuyRate": 365.29,
-                "averageSellRate": 362.61,
+                "totalAmount": 233647183.3,
+                "buyAmount": 152635595,
+                "buyQuantity": 395449,
+                "buyTransactions": 1153,
+                "buyQuantityPercentage": 4.85,
+                "sellAmount": 81011588.3,
+                "sellQuantity": 264014,
+                "sellTransactions": 641,
+                "sellQuantityPercentage": 3.24,
+                "matchingAmount": 3302365.3,
+                "matchingQuantity": 9651,
+                "matchingTransactions": 25,
+                "averageBuyRate": 385.98,
+                "averageSellRate": 306.85,
                 "topStock": {
-                    "symbol": "SBI",
-                    "name": "Nepal SBI Bank Limited",
-                    "iconUrl": "sharehub/images/2025/01/13/102340-nepal-sbi-bank-logo.png",
-                    "totalAmount": 10650332.6,
-                    "buyAmount": 10381412.6,
-                    "sellAmount": 268920
+                    "symbol": "SAHAS",
+                    "name": "Sahas Urja Limited",
+                    "iconUrl": "sharehub/images/2024/09/18/010331-sahas-logo.png",
+                    "totalAmount": 30748767.5,
+                    "buyAmount": 29751851.7,
+                    "sellAmount": 996915.8
                 }
             }
         },
@@ -319,8 +296,8 @@
                 "averageShareTransferDays": 2.8,
                 "averageCashDepositDays": 5.97
             },
-            "thirtyDaysTurnover": 6538855527.48,
-            "latestTurnover": 99390412.4,
+            "thirtyDaysTurnover": 6277371920.48,
+            "latestTurnover": 90212949.19999999,
             "todayStats": null
         },
         "4": {
@@ -331,8 +308,8 @@
                 "averageShareTransferDays": 2.97,
                 "averageCashDepositDays": 3.12
             },
-            "thirtyDaysTurnover": 5569688652.07,
-            "latestTurnover": 114704854.21000001,
+            "thirtyDaysTurnover": 5485413522.23,
+            "latestTurnover": 111514477.86,
             "todayStats": null
         },
         "57": {
@@ -343,8 +320,8 @@
                 "averageShareTransferDays": 3.65,
                 "averageCashDepositDays": 6.88
             },
-            "thirtyDaysTurnover": 5460966558.46,
-            "latestTurnover": 102298290.79,
+            "thirtyDaysTurnover": 5298311375.96,
+            "latestTurnover": 127678703.4,
             "todayStats": null
         },
         "77": {
@@ -355,8 +332,20 @@
                 "averageShareTransferDays": 11.08,
                 "averageCashDepositDays": 8337
             },
-            "thirtyDaysTurnover": 5307845450.09,
-            "latestTurnover": 117404234.8,
+            "thirtyDaysTurnover": 5258553648.89,
+            "latestTurnover": 86564302.69999999,
+            "todayStats": null
+        },
+        "39": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-39-sumeru-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 6,
+                "averageShareTransferDays": 2.33,
+                "averageCashDepositDays": 3.33
+            },
+            "thirtyDaysTurnover": 4794223691.78,
+            "latestTurnover": 74658361.2,
             "todayStats": null
         },
         "35": {
@@ -367,43 +356,8 @@
                 "averageShareTransferDays": 2.83,
                 "averageCashDepositDays": 3.89
             },
-            "thirtyDaysTurnover": 5001791688.72,
-            "latestTurnover": 120108034.2,
-            "todayStats": {
-                "totalAmount": 120108034.2,
-                "buyAmount": 60215234.7,
-                "buyQuantity": 155900,
-                "buyTransactions": 686,
-                "buyQuantityPercentage": 2.16,
-                "sellAmount": 59892799.5,
-                "sellQuantity": 146246,
-                "sellTransactions": 487,
-                "sellQuantityPercentage": 2.02,
-                "matchingAmount": 2196125.3,
-                "matchingQuantity": 5132,
-                "matchingTransactions": 14,
-                "averageBuyRate": 386.24,
-                "averageSellRate": 409.53,
-                "topStock": {
-                    "symbol": "CKHL",
-                    "name": "Chirkhwa Hydropower Limited ",
-                    "iconUrl": "sharehub/icons/2024/08/08/011214-chirkhwa.png",
-                    "totalAmount": 10433858.4,
-                    "buyAmount": 9127203.4,
-                    "sellAmount": 1306655
-                }
-            }
-        },
-        "39": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012453-broker-39-sumeru-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 6,
-                "averageShareTransferDays": 2.33,
-                "averageCashDepositDays": 3.33
-            },
-            "thirtyDaysTurnover": 4952516924.58,
-            "latestTurnover": 92229289.9,
+            "thirtyDaysTurnover": 4748502606.78,
+            "latestTurnover": 100270713.4,
             "todayStats": null
         },
         "32": {
@@ -414,30 +368,42 @@
                 "averageShareTransferDays": 2.38,
                 "averageCashDepositDays": 2.88
             },
-            "thirtyDaysTurnover": 4405520874.43,
-            "latestTurnover": 135439768,
+            "thirtyDaysTurnover": 4308668883.83,
+            "latestTurnover": 102177003.1,
+            "todayStats": null
+        },
+        "56": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-56-sri-hari-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.07,
+                "totalRatings": 14,
+                "averageShareTransferDays": 3.29,
+                "averageCashDepositDays": 5.14
+            },
+            "thirtyDaysTurnover": 4245852181.14,
+            "latestTurnover": 332152647.96,
             "todayStats": {
-                "totalAmount": 135439768,
-                "buyAmount": 69140056.4,
-                "buyQuantity": 187524,
-                "buyTransactions": 763,
-                "buyQuantityPercentage": 2.59,
-                "sellAmount": 66299711.6,
-                "sellQuantity": 158061,
-                "sellTransactions": 693,
-                "sellQuantityPercentage": 2.18,
-                "matchingAmount": 1748730.7,
-                "matchingQuantity": 3691,
-                "matchingTransactions": 13,
-                "averageBuyRate": 368.7,
-                "averageSellRate": 419.46,
+                "totalAmount": 332152647.96,
+                "buyAmount": 53519954.96,
+                "buyQuantity": 127376,
+                "buyTransactions": 573,
+                "buyQuantityPercentage": 1.56,
+                "sellAmount": 278632693,
+                "sellQuantity": 303754,
+                "sellTransactions": 509,
+                "sellQuantityPercentage": 3.73,
+                "matchingAmount": 376835.7,
+                "matchingQuantity": 1073,
+                "matchingTransactions": 6,
+                "averageBuyRate": 420.17,
+                "averageSellRate": 917.3,
                 "topStock": {
-                    "symbol": "RFPL",
-                    "name": "River Falls Power Limited",
-                    "iconUrl": "sharehub/images/2025/06/05/095721-riverfalls-power-limited-logo.png",
-                    "totalAmount": 21316428.7,
-                    "buyAmount": 20374178.7,
-                    "sellAmount": 942250
+                    "symbol": "SBL",
+                    "name": "Siddhartha Bank Limited",
+                    "iconUrl": "sharehub/images/2025/01/08/070230-siddharth-bank-logo.png",
+                    "totalAmount": 4316500,
+                    "buyAmount": 4316500,
+                    "sellAmount": 0
                 }
             }
         },
@@ -449,20 +415,8 @@
                 "averageShareTransferDays": 3.2,
                 "averageCashDepositDays": 3.4
             },
-            "thirtyDaysTurnover": 4110549518.49,
-            "latestTurnover": 74960801.45,
-            "todayStats": null
-        },
-        "56": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-56-sri-hari-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.07,
-                "totalRatings": 14,
-                "averageShareTransferDays": 3.29,
-                "averageCashDepositDays": 5.14
-            },
-            "thirtyDaysTurnover": 4041989252.58,
-            "latestTurnover": 69249942.5,
+            "thirtyDaysTurnover": 4034549025.29,
+            "latestTurnover": 104353156.4,
             "todayStats": null
         },
         "74": {
@@ -473,8 +427,8 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 4.6
             },
-            "thirtyDaysTurnover": 3942967328,
-            "latestTurnover": 77887262.4,
+            "thirtyDaysTurnover": 3821931840.7,
+            "latestTurnover": 78166793.1,
             "todayStats": null
         },
         "6": {
@@ -485,8 +439,8 @@
                 "averageShareTransferDays": 1.74,
                 "averageCashDepositDays": 2.74
             },
-            "thirtyDaysTurnover": 3841078662.65,
-            "latestTurnover": 75653493.4,
+            "thirtyDaysTurnover": 3688252250.32,
+            "latestTurnover": 88997334.5,
             "todayStats": null
         },
         "62": {
@@ -497,8 +451,8 @@
                 "averageShareTransferDays": 18.6,
                 "averageCashDepositDays": 17.6
             },
-            "thirtyDaysTurnover": 3738517966.62,
-            "latestTurnover": 95947573.6,
+            "thirtyDaysTurnover": 3563171609.62,
+            "latestTurnover": 61548572.6,
             "todayStats": null
         },
         "65": {
@@ -509,8 +463,8 @@
                 "averageShareTransferDays": 3.33,
                 "averageCashDepositDays": 3.33
             },
-            "thirtyDaysTurnover": 3620083521.8,
-            "latestTurnover": 23490010,
+            "thirtyDaysTurnover": 3350696824.6,
+            "latestTurnover": 38250124.4,
             "todayStats": null
         },
         "64": {
@@ -521,8 +475,8 @@
                 "averageShareTransferDays": 1.95,
                 "averageCashDepositDays": 2.6
             },
-            "thirtyDaysTurnover": 3264401261.68,
-            "latestTurnover": 73671107.69999999,
+            "thirtyDaysTurnover": 3185474134.48,
+            "latestTurnover": 80635452.2,
             "todayStats": null
         },
         "52": {
@@ -533,20 +487,8 @@
                 "averageShareTransferDays": 2.64,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 3228881531.64,
-            "latestTurnover": 60689041.7,
-            "todayStats": null
-        },
-        "60": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-60-nagarik-stock-dealer.jpg",
-            "rating": {
-                "averageRating": 3,
-                "totalRatings": 1,
-                "averageShareTransferDays": 2,
-                "averageCashDepositDays": 2
-            },
-            "thirtyDaysTurnover": 3168964342.2,
-            "latestTurnover": 61756546.7,
+            "thirtyDaysTurnover": 3112685897.44,
+            "latestTurnover": 83893684.69999999,
             "todayStats": null
         },
         "28": {
@@ -557,8 +499,20 @@
                 "averageShareTransferDays": 6.67,
                 "averageCashDepositDays": 7
             },
-            "thirtyDaysTurnover": 3143049352.25,
-            "latestTurnover": 72825299.3,
+            "thirtyDaysTurnover": 3068068933.11,
+            "latestTurnover": 89055749.76,
+            "todayStats": null
+        },
+        "60": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-60-nagarik-stock-dealer.jpg",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 1,
+                "averageShareTransferDays": 2,
+                "averageCashDepositDays": 2
+            },
+            "thirtyDaysTurnover": 3047717168.1,
+            "latestTurnover": 42494434,
             "todayStats": null
         },
         "16": {
@@ -569,8 +523,8 @@
                 "averageShareTransferDays": 2.33,
                 "averageCashDepositDays": 2.89
             },
-            "thirtyDaysTurnover": 3083449877.8,
-            "latestTurnover": 72173803.9,
+            "thirtyDaysTurnover": 2978548138,
+            "latestTurnover": 81135859.9,
             "todayStats": null
         },
         "41": {
@@ -581,20 +535,8 @@
                 "averageShareTransferDays": 2.94,
                 "averageCashDepositDays": 2.83
             },
-            "thirtyDaysTurnover": 3064486669.23,
-            "latestTurnover": 40822366.1,
-            "todayStats": null
-        },
-        "75": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-75-mega-stock-markets-limited.png",
-            "rating": {
-                "averageRating": 3.83,
-                "totalRatings": 6,
-                "averageShareTransferDays": 2.5,
-                "averageCashDepositDays": 3.67
-            },
-            "thirtyDaysTurnover": 2925970934.3,
-            "latestTurnover": 78746518.7,
+            "thirtyDaysTurnover": 2959248416.43,
+            "latestTurnover": 55551253.5,
             "todayStats": null
         },
         "36": {
@@ -605,8 +547,20 @@
                 "averageShareTransferDays": 3.2,
                 "averageCashDepositDays": 3.8
             },
-            "thirtyDaysTurnover": 2906359678.94,
-            "latestTurnover": 54047008.7,
+            "thirtyDaysTurnover": 2857734927.21,
+            "latestTurnover": 87773070.47,
+            "todayStats": null
+        },
+        "75": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012503-broker-75-mega-stock-markets-limited.png",
+            "rating": {
+                "averageRating": 3.83,
+                "totalRatings": 6,
+                "averageShareTransferDays": 2.5,
+                "averageCashDepositDays": 3.67
+            },
+            "thirtyDaysTurnover": 2840973911,
+            "latestTurnover": 77283349.7,
             "todayStats": null
         },
         "25": {
@@ -617,8 +571,8 @@
                 "averageShareTransferDays": 2.8,
                 "averageCashDepositDays": 3.6
             },
-            "thirtyDaysTurnover": 2784907421.2,
-            "latestTurnover": 44693111.9,
+            "thirtyDaysTurnover": 2707995546.5,
+            "latestTurnover": 58014607,
             "todayStats": null
         },
         "94": {
@@ -629,20 +583,8 @@
                 "averageShareTransferDays": 3.5,
                 "averageCashDepositDays": 3.5
             },
-            "thirtyDaysTurnover": 2648016620.53,
-            "latestTurnover": 24791127.4,
-            "todayStats": null
-        },
-        "26": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-26-asian-securities-private-ltd.png",
-            "rating": {
-                "averageRating": 4.71,
-                "totalRatings": 7,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3.57
-            },
-            "thirtyDaysTurnover": 2579431927.08,
-            "latestTurnover": 56311035,
+            "thirtyDaysTurnover": 2552636736.63,
+            "latestTurnover": 17475996.1,
             "todayStats": null
         },
         "63": {
@@ -653,20 +595,78 @@
                 "averageShareTransferDays": 6.33,
                 "averageCashDepositDays": 8
             },
-            "thirtyDaysTurnover": 2562975554.31,
-            "latestTurnover": 40348820.3,
-            "todayStats": null
+            "thirtyDaysTurnover": 2547208918.91,
+            "latestTurnover": 136101446.6,
+            "todayStats": {
+                "totalAmount": 136101446.6,
+                "buyAmount": 116621980.8,
+                "buyQuantity": 122115,
+                "buyTransactions": 180,
+                "buyQuantityPercentage": 1.5,
+                "sellAmount": 19479465.8,
+                "sellQuantity": 54265,
+                "sellTransactions": 194,
+                "sellQuantityPercentage": 0.67,
+                "matchingAmount": 0,
+                "matchingQuantity": 0,
+                "matchingTransactions": 0,
+                "averageBuyRate": 955.02,
+                "averageSellRate": 358.97,
+                "topStock": {
+                    "symbol": "SBLD2091",
+                    "name": "7.25% SBL Debenture 2091 (SBLD2091)",
+                    "iconUrl": "sharehub/images/2025/01/08/070230-siddharth-bank-logo.png",
+                    "totalAmount": 100357086,
+                    "buyAmount": 100357086,
+                    "sellAmount": 0
+                }
+            }
         },
-        "59": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-59-deevyaa-securities-stock-house-pvt-ltd.png",
+        "66": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012500-broker-66-miyo-securities-pvt-ltd.png",
             "rating": {
                 "averageRating": 5,
-                "totalRatings": 5,
+                "totalRatings": 0,
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 2547737486.4,
-            "latestTurnover": 42118162.6,
+            "thirtyDaysTurnover": 2497202963.82,
+            "latestTurnover": 161124045.1,
+            "todayStats": {
+                "totalAmount": 161124045.1,
+                "buyAmount": 142073364.7,
+                "buyQuantity": 189579,
+                "buyTransactions": 341,
+                "buyQuantityPercentage": 2.33,
+                "sellAmount": 19050680.4,
+                "sellQuantity": 51108,
+                "sellTransactions": 172,
+                "sellQuantityPercentage": 0.63,
+                "matchingAmount": 238909,
+                "matchingQuantity": 587,
+                "matchingTransactions": 3,
+                "averageBuyRate": 749.42,
+                "averageSellRate": 372.75,
+                "topStock": {
+                    "symbol": "SBLD2091",
+                    "name": "7.25% SBL Debenture 2091 (SBLD2091)",
+                    "iconUrl": "sharehub/images/2025/01/08/070230-siddharth-bank-logo.png",
+                    "totalAmount": 63300000,
+                    "buyAmount": 63300000,
+                    "sellAmount": 0
+                }
+            }
+        },
+        "26": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012452-broker-26-asian-securities-private-ltd.png",
+            "rating": {
+                "averageRating": 4.71,
+                "totalRatings": 7,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3.57
+            },
+            "thirtyDaysTurnover": 2476194360.67,
+            "latestTurnover": 52562009.5,
             "todayStats": null
         },
         "29": {
@@ -677,8 +677,20 @@
                 "averageShareTransferDays": 2.71,
                 "averageCashDepositDays": 5.14
             },
-            "thirtyDaysTurnover": 2542367771.27,
-            "latestTurnover": 40819010.4,
+            "thirtyDaysTurnover": 2450442089.37,
+            "latestTurnover": 68165291.5,
+            "todayStats": null
+        },
+        "59": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012457-broker-59-deevyaa-securities-stock-house-pvt-ltd.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 5,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 2444356734.7,
+            "latestTurnover": 46484910.3,
             "todayStats": null
         },
         "22": {
@@ -689,20 +701,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3.6
             },
-            "thirtyDaysTurnover": 2485342958.23,
-            "latestTurnover": 79517014.02,
-            "todayStats": null
-        },
-        "66": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012500-broker-66-miyo-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 2440216530.12,
-            "latestTurnover": 79877904.80000001,
+            "thirtyDaysTurnover": 2366536386.81,
+            "latestTurnover": 66125282.160000004,
             "todayStats": null
         },
         "81": {
@@ -713,8 +713,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 2395809699.38,
-            "latestTurnover": 29504057.799999997,
+            "thirtyDaysTurnover": 2365642846.78,
+            "latestTurnover": 50165263.7,
             "todayStats": null
         },
         "43": {
@@ -725,8 +725,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3.33
             },
-            "thirtyDaysTurnover": 2350657302.39,
-            "latestTurnover": 50240822.419999994,
+            "thirtyDaysTurnover": 2234730532.69,
+            "latestTurnover": 64357165.1,
             "todayStats": null
         },
         "21": {
@@ -737,8 +737,8 @@
                 "averageShareTransferDays": 3.44,
                 "averageCashDepositDays": 13.56
             },
-            "thirtyDaysTurnover": 2254690662,
-            "latestTurnover": 41668114.6,
+            "thirtyDaysTurnover": 2169916443.3,
+            "latestTurnover": 59089343.4,
             "todayStats": null
         },
         "71": {
@@ -749,8 +749,8 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 2239595696.3,
-            "latestTurnover": 55313103.6,
+            "thirtyDaysTurnover": 2121422018.6,
+            "latestTurnover": 35196320.7,
             "todayStats": null
         },
         "47": {
@@ -761,8 +761,8 @@
                 "averageShareTransferDays": 4.14,
                 "averageCashDepositDays": 6.57
             },
-            "thirtyDaysTurnover": 2169535937.85,
-            "latestTurnover": 45285576,
+            "thirtyDaysTurnover": 2116139807.25,
+            "latestTurnover": 60763410.9,
             "todayStats": null
         },
         "1": {
@@ -773,8 +773,8 @@
                 "averageShareTransferDays": 1.67,
                 "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 2115888077.93,
-            "latestTurnover": 39195244.7,
+            "thirtyDaysTurnover": 2041536651.93,
+            "latestTurnover": 47276962.400000006,
             "todayStats": null
         },
         "8": {
@@ -785,8 +785,8 @@
                 "averageShareTransferDays": 6,
                 "averageCashDepositDays": 7.6
             },
-            "thirtyDaysTurnover": 2034182639.99,
-            "latestTurnover": 67363391.1,
+            "thirtyDaysTurnover": 1984961151.35,
+            "latestTurnover": 40905857.5,
             "todayStats": null
         },
         "69": {
@@ -797,8 +797,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1943542705.21,
-            "latestTurnover": 28601420.7,
+            "thirtyDaysTurnover": 1937587410.01,
+            "latestTurnover": 105130597,
             "todayStats": null
         },
         "13": {
@@ -809,8 +809,8 @@
                 "averageShareTransferDays": 6.43,
                 "averageCashDepositDays": 3.43
             },
-            "thirtyDaysTurnover": 1901494845.01,
-            "latestTurnover": 50915448.900000006,
+            "thirtyDaysTurnover": 1845203147.81,
+            "latestTurnover": 43635893.900000006,
             "todayStats": null
         },
         "101": {
@@ -821,8 +821,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1887574210.77,
-            "latestTurnover": 36096250.8,
+            "thirtyDaysTurnover": 1790166759.67,
+            "latestTurnover": 28166768.2,
             "todayStats": null
         },
         "7": {
@@ -833,8 +833,8 @@
                 "averageShareTransferDays": 2.75,
                 "averageCashDepositDays": 4.75
             },
-            "thirtyDaysTurnover": 1829805596.97,
-            "latestTurnover": 49577940.7,
+            "thirtyDaysTurnover": 1768798989.97,
+            "latestTurnover": 43365877.5,
             "todayStats": null
         },
         "51": {
@@ -845,8 +845,8 @@
                 "averageShareTransferDays": 2.71,
                 "averageCashDepositDays": 4.86
             },
-            "thirtyDaysTurnover": 1766210368.28,
-            "latestTurnover": 37967693.8,
+            "thirtyDaysTurnover": 1715335913.98,
+            "latestTurnover": 42697770.6,
             "todayStats": null
         },
         "19": {
@@ -857,8 +857,8 @@
                 "averageShareTransferDays": 2.8,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 1753313857.16,
-            "latestTurnover": 43581856.3,
+            "thirtyDaysTurnover": 1709535574.68,
+            "latestTurnover": 49427406.1,
             "todayStats": null
         },
         "40": {
@@ -869,8 +869,8 @@
                 "averageShareTransferDays": 5,
                 "averageCashDepositDays": 5.5
             },
-            "thirtyDaysTurnover": 1704485437.15,
-            "latestTurnover": 27456710.1,
+            "thirtyDaysTurnover": 1616055403.95,
+            "latestTurnover": 28266364.799999997,
             "todayStats": null
         },
         "96": {
@@ -881,20 +881,8 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 2
             },
-            "thirtyDaysTurnover": 1582190847.7,
-            "latestTurnover": 54220748.5,
-            "todayStats": null
-        },
-        "53": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-53-investment-management-nepal-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.8,
-                "totalRatings": 5,
-                "averageShareTransferDays": 4.2,
-                "averageCashDepositDays": 5.2
-            },
-            "thirtyDaysTurnover": 1494032482.8,
-            "latestTurnover": 44232521.8,
+            "thirtyDaysTurnover": 1532913886.7,
+            "latestTurnover": 29583350.3,
             "todayStats": null
         },
         "80": {
@@ -905,56 +893,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1489514297.7,
-            "latestTurnover": 43035276.5,
+            "thirtyDaysTurnover": 1473027964.2,
+            "latestTurnover": 36038152.5,
             "todayStats": null
         },
-        "3": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012510-broker-3-arun-securities-pvt-ltd.png",
+        "53": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-53-investment-management-nepal-pvt-ltd.png",
             "rating": {
-                "averageRating": 4.75,
-                "totalRatings": 4,
-                "averageShareTransferDays": 1.75,
-                "averageCashDepositDays": 2
+                "averageRating": 4.8,
+                "totalRatings": 5,
+                "averageShareTransferDays": 4.2,
+                "averageCashDepositDays": 5.2
             },
-            "thirtyDaysTurnover": 1456082380.67,
-            "latestTurnover": 41844130.4,
-            "todayStats": null
-        },
-        "92": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-92-roadshow-securities-limited.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 1422638725.2,
-            "latestTurnover": 17071117.6,
-            "todayStats": null
-        },
-        "88": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-88-blue-chip-securities-ltd.jpg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 1416024335.5,
-            "latestTurnover": 14562346.8,
-            "todayStats": null
-        },
-        "84": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012505-broker-84-milky-way-share-broker-company-ltd.png",
-            "rating": {
-                "averageRating": 2,
-                "totalRatings": 1,
-                "averageShareTransferDays": 11,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 1402659937.6,
-            "latestTurnover": 44435085.7,
+            "thirtyDaysTurnover": 1459911273.5,
+            "latestTurnover": 38186564.6,
             "todayStats": null
         },
         "20": {
@@ -965,8 +917,56 @@
                 "averageShareTransferDays": 5.8,
                 "averageCashDepositDays": 16.2
             },
-            "thirtyDaysTurnover": 1377234399.64,
-            "latestTurnover": 60004505,
+            "thirtyDaysTurnover": 1424073167.94,
+            "latestTurnover": 92635877.6,
+            "todayStats": null
+        },
+        "3": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012510-broker-3-arun-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.75,
+                "totalRatings": 4,
+                "averageShareTransferDays": 1.75,
+                "averageCashDepositDays": 2
+            },
+            "thirtyDaysTurnover": 1411710911.92,
+            "latestTurnover": 33849671.8,
+            "todayStats": null
+        },
+        "92": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012507-broker-92-roadshow-securities-limited.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1410609395,
+            "latestTurnover": 67533275.1,
+            "todayStats": null
+        },
+        "88": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-88-blue-chip-securities-ltd.jpg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1362371323.9,
+            "latestTurnover": 9899018.6,
+            "todayStats": null
+        },
+        "84": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012505-broker-84-milky-way-share-broker-company-ltd.png",
+            "rating": {
+                "averageRating": 2,
+                "totalRatings": 1,
+                "averageShareTransferDays": 11,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 1349742224.3,
+            "latestTurnover": 21655693.8,
             "todayStats": null
         },
         "67": {
@@ -977,8 +977,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1364924188.58,
-            "latestTurnover": 37000161.099999994,
+            "thirtyDaysTurnover": 1337798094.28,
+            "latestTurnover": 27003941.5,
             "todayStats": null
         },
         "82": {
@@ -989,8 +989,8 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 1287391019.1,
-            "latestTurnover": 38517636.1,
+            "thirtyDaysTurnover": 1239308316,
+            "latestTurnover": 13899458.399999999,
             "todayStats": null
         },
         "85": {
@@ -1001,20 +1001,8 @@
                 "averageShareTransferDays": 2,
                 "averageCashDepositDays": 2
             },
-            "thirtyDaysTurnover": 1272402715.2,
-            "latestTurnover": 23561429.9,
-            "todayStats": null
-        },
-        "54": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-54-sewa-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 4.33,
-                "totalRatings": 9,
-                "averageShareTransferDays": 29.89,
-                "averageCashDepositDays": 22224.78
-            },
-            "thirtyDaysTurnover": 1192206568.62,
-            "latestTurnover": 22313416.84,
+            "thirtyDaysTurnover": 1182240718.6,
+            "latestTurnover": 11327796.2,
             "todayStats": null
         },
         "95": {
@@ -1025,8 +1013,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1190069471.79,
-            "latestTurnover": 11028757.39,
+            "thirtyDaysTurnover": 1160879335.19,
+            "latestTurnover": 16094113,
+            "todayStats": null
+        },
+        "54": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012456-broker-54-sewa-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 4.33,
+                "totalRatings": 9,
+                "averageShareTransferDays": 29.89,
+                "averageCashDepositDays": 22224.78
+            },
+            "thirtyDaysTurnover": 1140312396.52,
+            "latestTurnover": 17616614.3,
             "todayStats": null
         },
         "70": {
@@ -1037,20 +1037,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1166274340.7,
-            "latestTurnover": 37404405.3,
-            "todayStats": null
-        },
-        "83": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2024/08/08/125226-shpc.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 0,
-                "averageShareTransferDays": 3,
-                "averageCashDepositDays": 3
-            },
-            "thirtyDaysTurnover": 1145558151,
-            "latestTurnover": 15047733.9,
+            "thirtyDaysTurnover": 1127503613.3,
+            "latestTurnover": 24335805,
             "todayStats": null
         },
         "100": {
@@ -1061,8 +1049,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1143948495.68,
-            "latestTurnover": 28293878.299999997,
+            "thirtyDaysTurnover": 1120121803.08,
+            "latestTurnover": 56878042.300000004,
+            "todayStats": null
+        },
+        "83": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2024/08/08/125226-shpc.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 0,
+                "averageShareTransferDays": 3,
+                "averageCashDepositDays": 3
+            },
+            "thirtyDaysTurnover": 1116632037.9,
+            "latestTurnover": 11665191.2,
             "todayStats": null
         },
         "91": {
@@ -1073,8 +1073,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1118695318.45,
-            "latestTurnover": 17745531,
+            "thirtyDaysTurnover": 1071536459.55,
+            "latestTurnover": 24284489.799999997,
             "todayStats": null
         },
         "11": {
@@ -1085,20 +1085,8 @@
                 "averageShareTransferDays": 2.58,
                 "averageCashDepositDays": 3.42
             },
-            "thirtyDaysTurnover": 1076553380.72,
-            "latestTurnover": 16180903.899999999,
-            "todayStats": null
-        },
-        "46": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-46-kalika-securities-pvt-ltd.png",
-            "rating": {
-                "averageRating": 3,
-                "totalRatings": 2,
-                "averageShareTransferDays": 5,
-                "averageCashDepositDays": 7.5
-            },
-            "thirtyDaysTurnover": 1038086171.52,
-            "latestTurnover": 28915492.200000003,
+            "thirtyDaysTurnover": 1041700901.92,
+            "latestTurnover": 20881324.5,
             "todayStats": null
         },
         "10": {
@@ -1109,8 +1097,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 1019918266.02,
-            "latestTurnover": 34982539.6,
+            "thirtyDaysTurnover": 1012619847.12,
+            "latestTurnover": 30423582.7,
+            "todayStats": null
+        },
+        "46": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012455-broker-46-kalika-securities-pvt-ltd.png",
+            "rating": {
+                "averageRating": 3,
+                "totalRatings": 2,
+                "averageShareTransferDays": 5,
+                "averageCashDepositDays": 7.5
+            },
+            "thirtyDaysTurnover": 1001974315.72,
+            "latestTurnover": 24837510.4,
             "todayStats": null
         },
         "5": {
@@ -1121,20 +1121,8 @@
                 "averageShareTransferDays": 4,
                 "averageCashDepositDays": 5
             },
-            "thirtyDaysTurnover": 1007570309.4,
-            "latestTurnover": 21391108.9,
-            "todayStats": null
-        },
-        "72": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012502-broker-72-hatemalo-financial-services-private-limited.jpeg",
-            "rating": {
-                "averageRating": 2.33,
-                "totalRatings": 3,
-                "averageShareTransferDays": 4,
-                "averageCashDepositDays": 8.67
-            },
-            "thirtyDaysTurnover": 971180152.12,
-            "latestTurnover": 21894491.2,
+            "thirtyDaysTurnover": 982012724.7,
+            "latestTurnover": 27850299,
             "todayStats": null
         },
         "99": {
@@ -1145,8 +1133,20 @@
                 "averageShareTransferDays": 3.5,
                 "averageCashDepositDays": 4
             },
-            "thirtyDaysTurnover": 970913718.2,
-            "latestTurnover": 64929626.699999996,
+            "thirtyDaysTurnover": 961096928.1,
+            "latestTurnover": 30254494.099999998,
+            "todayStats": null
+        },
+        "72": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012502-broker-72-hatemalo-financial-services-private-limited.jpeg",
+            "rating": {
+                "averageRating": 2.33,
+                "totalRatings": 3,
+                "averageShareTransferDays": 4,
+                "averageCashDepositDays": 8.67
+            },
+            "thirtyDaysTurnover": 947529331.02,
+            "latestTurnover": 18002639.6,
             "todayStats": null
         },
         "86": {
@@ -1157,8 +1157,8 @@
                 "averageShareTransferDays": 9,
                 "averageCashDepositDays": 9
             },
-            "thirtyDaysTurnover": 856527340.1,
-            "latestTurnover": 28080497.2,
+            "thirtyDaysTurnover": 839850792.7,
+            "latestTurnover": 19392508.5,
             "todayStats": null
         },
         "18": {
@@ -1169,8 +1169,8 @@
                 "averageShareTransferDays": 334.67,
                 "averageCashDepositDays": 233334.33
             },
-            "thirtyDaysTurnover": 807068721.05,
-            "latestTurnover": 16336408.5,
+            "thirtyDaysTurnover": 764302302.85,
+            "latestTurnover": 16194618.3,
             "todayStats": null
         },
         "89": {
@@ -1181,8 +1181,8 @@
                 "averageShareTransferDays": 2.22,
                 "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 786624293.6,
-            "latestTurnover": 16021537,
+            "thirtyDaysTurnover": 738971593.4,
+            "latestTurnover": 18487936.299999997,
             "todayStats": null
         },
         "37": {
@@ -1193,20 +1193,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 711602886.54,
-            "latestTurnover": 15846777.5,
-            "todayStats": null
-        },
-        "68": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-68-elite-stock-house-limited.jpeg",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 1,
-                "averageShareTransferDays": 2,
-                "averageCashDepositDays": 4
-            },
-            "thirtyDaysTurnover": 661430464.14,
-            "latestTurnover": 7775266.2,
+            "thirtyDaysTurnover": 684377315.94,
+            "latestTurnover": 11745665.399999999,
             "todayStats": null
         },
         "76": {
@@ -1217,8 +1205,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 647460241.5,
-            "latestTurnover": 17017491,
+            "thirtyDaysTurnover": 648942543.5,
+            "latestTurnover": 4119202,
+            "todayStats": null
+        },
+        "68": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012501-broker-68-elite-stock-house-limited.jpeg",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 1,
+                "averageShareTransferDays": 2,
+                "averageCashDepositDays": 4
+            },
+            "thirtyDaysTurnover": 640056992.64,
+            "latestTurnover": 15823864.8,
             "todayStats": null
         },
         "97": {
@@ -1229,8 +1229,8 @@
                 "averageShareTransferDays": 1.67,
                 "averageCashDepositDays": 2.67
             },
-            "thirtyDaysTurnover": 547458289.3,
-            "latestTurnover": 19416277.2,
+            "thirtyDaysTurnover": 575116218.7,
+            "latestTurnover": 38627112.6,
             "todayStats": null
         },
         "90": {
@@ -1241,20 +1241,8 @@
                 "averageShareTransferDays": 2.5,
                 "averageCashDepositDays": 13
             },
-            "thirtyDaysTurnover": 492702442.4,
-            "latestTurnover": 16768076.200000001,
-            "todayStats": null
-        },
-        "87": {
-            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-87-spsa-securities-limited.png",
-            "rating": {
-                "averageRating": 5,
-                "totalRatings": 2,
-                "averageShareTransferDays": 2,
-                "averageCashDepositDays": 2.5
-            },
-            "thirtyDaysTurnover": 453686595.5,
-            "latestTurnover": 6606380.6,
+            "thirtyDaysTurnover": 491254867.7,
+            "latestTurnover": 17190492.8,
             "todayStats": null
         },
         "61": {
@@ -1265,8 +1253,20 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 429920578,
-            "latestTurnover": 10153844,
+            "thirtyDaysTurnover": 444915813.8,
+            "latestTurnover": 29449321.7,
+            "todayStats": null
+        },
+        "87": {
+            "imageUrl": "https://cdn.arthakendra.com/sharehub/images/2025/05/27/012506-broker-87-spsa-securities-limited.png",
+            "rating": {
+                "averageRating": 5,
+                "totalRatings": 2,
+                "averageShareTransferDays": 2,
+                "averageCashDepositDays": 2.5
+            },
+            "thirtyDaysTurnover": 438111907.1,
+            "latestTurnover": 6979954.5,
             "todayStats": null
         },
         "98": {
@@ -1277,8 +1277,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 229400995.4,
-            "latestTurnover": 2610916.3,
+            "thirtyDaysTurnover": 213864486.1,
+            "latestTurnover": 1295768.6,
             "todayStats": null
         },
         "78": {
@@ -1289,8 +1289,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 150496759,
-            "latestTurnover": 3813997.7,
+            "thirtyDaysTurnover": 155603905.9,
+            "latestTurnover": 11304730.9,
             "todayStats": null
         },
         "79": {
@@ -1301,8 +1301,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 40897589.8,
-            "latestTurnover": 1628089.2,
+            "thirtyDaysTurnover": 43974830.7,
+            "latestTurnover": 4649700,
             "todayStats": null
         },
         "93": {
@@ -1313,8 +1313,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 33722846.9,
-            "latestTurnover": 813794,
+            "thirtyDaysTurnover": 32410875.5,
+            "latestTurnover": 334709,
             "todayStats": null
         },
         "73": {
@@ -1325,8 +1325,8 @@
                 "averageShareTransferDays": 3,
                 "averageCashDepositDays": 3
             },
-            "thirtyDaysTurnover": 3028398.4,
-            "latestTurnover": 46830,
+            "thirtyDaysTurnover": 3040053.4,
+            "latestTurnover": 11655,
             "todayStats": null
         }
     }
