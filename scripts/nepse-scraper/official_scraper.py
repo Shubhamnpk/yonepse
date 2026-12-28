@@ -256,7 +256,9 @@ def build_omf_rows_for_nepse_data(data_dir, omf_items=None):
         ltp = item.get('daily_nav')
         daily_nav_date = item.get('daily_nav_date')
         official = _official_nav_map(symbol)
-        if official:
+        if not isinstance(daily_nav_date, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", daily_nav_date):
+            daily_nav_date = None
+        if official and (not daily_nav_date or not ltp or max(official) >= daily_nav_date):
             # Freshest authentic value wins, even if the snapshot is stale-dated
             # (this generalizes the old GSYM-only latest bump to all funds).
             latest_date = max(official)
@@ -264,22 +266,23 @@ def build_omf_rows_for_nepse_data(data_dir, omf_items=None):
                 print(f"  OMF amend {symbol} {daily_nav_date}: {ltp} -> "
                       f"{latest_date}: {official[latest_date]} (AMC)")
             ltp, daily_nav_date = official[latest_date], latest_date
+        if not daily_nav_date or not isinstance(ltp, (float, int)) or ltp <= 0:
+            continue
         prior_dates = sorted(d for d in official if daily_nav_date and d < daily_nav_date)
         if prior_dates:
             previous_close = official[prior_dates[-1]]
         else:
             previous_close = _prev_day_ltp_from_history(data_dir, symbol, daily_nav_date)
-            if previous_close is None:
-                previous_close = item.get('weekly_nav')
+
         change = (
             round(ltp - previous_close, 2)
             if isinstance(ltp, (int, float)) and isinstance(previous_close, (int, float))
-            else 0
+            else None
         )
         percent_change = (
             round((change / previous_close) * 100, 2)
             if isinstance(previous_close, (int, float)) and previous_close != 0
-            else 0
+            else None
         )
 
         mapped.append({

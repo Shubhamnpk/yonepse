@@ -440,7 +440,23 @@ def build_shards(
     validate_snapshot_date(snapshot_date, allow_future=allow_future)
     month = snapshot_date[:7]
     updated_at = npt_now().isoformat(timespec="seconds")
-    snapshot_series, skipped = extract_ltp_snapshot(rows)
+    # Open-ended funds have their own publication calendar. Never stamp a
+    # previous NAV with the exchange trading date, even across month ends.
+    market_rows, navs = [], {}
+    for row in rows:
+        if not isinstance(row, dict) or row.get("asset_type") != "open_ended_mutual_fund":
+            market_rows.append(row)
+            continue
+        day = row.get("last_updated")
+        symbol = normalize_symbol(row.get("symbol"))
+        value = normalize_ltp(row.get("ltp"))
+        try:
+            observed = datetime.strptime(day, "%Y-%m-%d").date().isoformat()
+        except (TypeError, ValueError):
+            continue
+        if symbol and observed <= snapshot_date and value and value > 0:
+            navs.setdefault(symbol, []).append((observed, value, "nepse_data.json"))
+    snapshot_series, skipped = extract_ltp_snapshot(market_rows)
 
     if not snapshot_series:
         raise ValueError("No valid LTP rows found in source snapshot.")
@@ -453,6 +469,12 @@ def build_shards(
     month_path = os.path.join(output_dir, "monthly", f"{month}.json")
     manifest_path = os.path.join(output_dir, "manifest.json")
 
+    if navs:
+        if not __package__:
+            import sys
+            sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        from omf_nav_history import merge_nav_points
+        merge_nav_points(navs, output_dir, dry_run)
     month_data = ensure_month_shape(load_json(month_path, {}), month)
     month_data = upsert_month(month_data, snapshot_date, snapshot_series, updated_at)
 

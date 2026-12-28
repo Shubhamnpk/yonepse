@@ -143,9 +143,11 @@ def fetch_open_ended_navs(session: requests.Session) -> List[Dict[str, Any]]:
         payload = fetch_page(session, start=len(rows), length=page_size)
         next_rows = payload.get("data", [])
         if not next_rows:
-            break
+            raise RuntimeError("Incomplete NAV pagination")
         rows.extend(next_rows)
 
+    if len(rows) != total:
+        raise RuntimeError("NAV count mismatch")
     return rows
 
 
@@ -170,6 +172,7 @@ def normalize_rows(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
             "daily_nav_date": clean_date(row.get("daily_date")),
             "weekly_nav": to_float(row.get("weekly_nav_price")),
             "weekly_nav_date": clean_date(row.get("weekly_date")),
+            "monthly_nav_date": clean_date(row.get("monthly_date")),
             "monthly_nav": to_float(row.get("monthly_nav_price")),
             "ltp": to_float(row.get("close")),
             "price_as_of": clean_date(row.get("published_date")),
@@ -178,6 +181,9 @@ def normalize_rows(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         }
         normalized.append({key: value for key, value in item.items() if value is not None})
 
+    symbols = [r.get("symbol") for r in normalized]
+    if not all(symbols) or len(set(symbols)) != len(symbols):
+        raise ValueError("Missing or duplicate NAV symbols")
     normalized.sort(key=lambda item: ((item.get("symbol") or ""), (item.get("fund_name") or "")))
     return normalized
 
